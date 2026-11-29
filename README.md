@@ -20,8 +20,8 @@ Curated list of top AI Tools.
 ## Art & Creativity
 
 | Tools | Used for | Link |
-| SFXMint | Free AI-generated CC0 sound effects for apps, games, and videos | [🔗](https://sfxmint.com/) |
 |------ | ------------ | :----------: |
+| SFXMint | Free AI-generated CC0 sound effects for apps, games, and videos | [🔗](https://sfxmint.com/) |
 | Wan3Video | Independent browser-based Wan 3.0 text-to-video and image-to-video generator with prompt guides and model comparisons | Free + Premium |
 | DoreArt AI | AI music generator for creating original songs, vocals, lyrics, and instrumental tracks from text prompts | [🔗](https://doreartai.com) |
 | AI Dog Generator | Create AI-generated dog photos or transform your own dog into a variety of artistic styles | [🔗](https://aidoggenerator.com) |
