@@ -539,6 +539,7 @@ Curated list of top AI Tools.
 
 | Tools | Used for | Link |
 |------ | ------------ | :----------: |
+| Record to Notes | Transcribe audio and video on-device in the browser, with optional paid cloud transcription | [🔗](https://recordtonotes.com/) |
 | Novastart | Infinite-canvas whiteboard OS for apps, shared canvases, and AI agents. Free plan with paid upgrades. | [🔗](https://novastart.com/) |
 | Doc2X | AI document parsing and translation; PDF/images to Word, Markdown and LaTeX with formula/table recognition. Free trial; paid memberships/credits and per-page API. | [🔗](https://doc2x.noedgeai.com/) |
 | Tudo | AI task manager for iPhone that turns voice notes, screenshots, and text into organized tasks and plans. | [🔗](https://blynkai.app/tudo/) |
