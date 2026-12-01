@@ -414,6 +414,7 @@ Curated list of top AI Tools.
 | deed.page | Static site hosting for AI agents. One HTTP request or MCP tool call publishes files to a permanent deed.page subdomain URL, with no account needed. Free plan without a card. | [🔗](https://deed.page) |
 | MoeRouter | A usage-based gateway for Claude, GPT and Gemini APIs, with cost-aware routing and CNY billing. | [🔗](https://moerouter.com/) |
 | Great Work Labs | 31 small task models (moderation, prompt-injection detection, embeddings, rerank, OCR, speech to text) behind one prepaid per-call API, with an MCP server. | [🔗](https://labs.greatwork.company/?ref=top-ai-tools) |
+| Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 
 
 ## Gaming, 3D, Motion
@@ -533,6 +534,7 @@ Curated list of top AI Tools.
 | AdVariq | AI ad creative and visual generator for solo founders, indie makers, and marketing teams to clone winning ads, edit product photos, and generate high-converting promotional assets | [🔗](https://advariq.com/) |
 | Revenue Scout | Finds public posts from people who need what you sell. Drafts replies you can review and post. | [🔗](https://revenuescout.ai/) |
 | BulkPublish | Schedule and publish posts to real social media accounts on 15 networks from one dashboard, REST API or hosted MCP server for AI agents | [🔗](https://www.bulkpublish.com) |
+| Spron | Daily SEO Articles on Autopilot | [🔗](https://spron.ai/) |
 | PostOnce | Posts one video or post to TikTok, Instagram, YouTube, LinkedIn, Facebook, X, Threads, Pinterest and Bluesky through official APIs; MCP server, skills and REST API | [🔗](https://postonce.to/?utm_source=github&utm_campaign=Top-AI-Tools) |
 
 
