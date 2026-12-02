@@ -138,6 +138,7 @@ Curated list of top AI Tools.
 | PicYep | Create AI photos, images and short videos from text or reference photos | [🔗](https://picyep.com) |
 | PalaPili | Free AI photo enhancer & image editor: unblur faces, upscale to 4K, edit by text prompts, plus cinematic AI video | [🔗](https://palapili.com) |
 | AI Holiday Portraits | AI Christmas family photos made from separate pictures of each person and pet, with a printable 5 x 7 in card; free watermarked preview, one-time galleries from $9 | [🔗](https://aiholidayportraits.com/) |
+| Luroa AI | Unlimited AI video & image generator on paid plans: sharp 2K pictures and videos that come back with their own sound, and no counter ticking down while you work. Combines GPT Image 2.6 (1K/2K stills) and MiniMax H3 (480p/768p 4-15s native-audio video across 8 aspect ratios) with one-click Animate with Sound. | [🔗](https://luroa.ai/) |
 
 ## Conversational AI
 
