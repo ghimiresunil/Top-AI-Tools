@@ -744,6 +744,7 @@ Curated list of top AI Tools.
 | AI Dev Jobs | AI/ML job board with public REST API for programmatic job search | [🔗](https://aidevboard.com)|
 | Resume Roaster | AI-powered resume critique with ATS scoring - upload your resume, get brutally honest feedback and keyword gap analysis against any job description. | [🔗](https://resume.roastlabai.com) |
 | JobEmerge | AI career copilot for job-fit analysis, resume translation, resume editing, and mock interviews | [🔗](https://www.jobemerge.work) |
+| BlueGeko Compensation Index | AI & Principal Engineering Search + P50–P90 Pay Index | [🔗](https://bluegeko.com/) |
 
 ## Others
 
