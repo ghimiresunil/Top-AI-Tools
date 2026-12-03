@@ -416,6 +416,7 @@ Curated list of top AI Tools.
 | Great Work Labs | 31 small task models (moderation, prompt-injection detection, embeddings, rerank, OCR, speech to text) behind one prepaid per-call API, with an MCP server. | [🔗](https://labs.greatwork.company/?ref=top-ai-tools) |
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
+| RailCall | Local-first and metered multi-model AI router with Apple Silicon Ollama execution, 500+ sandboxed micro-programs, and Ed25519-signed per-task cost receipts. | [🔗](https://railcall.ai/) |
 
 
 ## Gaming, 3D, Motion
