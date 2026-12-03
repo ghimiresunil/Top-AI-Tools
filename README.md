@@ -536,6 +536,7 @@ Curated list of top AI Tools.
 | Revenue Scout | Finds public posts from people who need what you sell. Drafts replies you can review and post. | [🔗](https://revenuescout.ai/) |
 | BulkPublish | Schedule and publish posts to real social media accounts on 15 networks from one dashboard, REST API or hosted MCP server for AI agents | [🔗](https://www.bulkpublish.com) |
 | Spron | Daily SEO Articles on Autopilot | [🔗](https://spron.ai/) |
+| Adspy | Hosted MCP server for Claude, ChatGPT and Codex to research brands' public Meta and Google ads and their organic social posts | [🔗](https://www.adspy.sh/) |
 
 
 ## Productivity
