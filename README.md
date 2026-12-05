@@ -417,6 +417,7 @@ Curated list of top AI Tools.
 | Great Work Labs | 31 small task models (moderation, prompt-injection detection, embeddings, rerank, OCR, speech to text) behind one prepaid per-call API, with an MCP server. | [🔗](https://labs.greatwork.company/?ref=top-ai-tools) |
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
+| Free LLM API Hub | Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced, with a no-auth JSON API and CSV | [🔗](https://freellmapihub.com/) |
 
 
 ## Gaming, 3D, Motion
