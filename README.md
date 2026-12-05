@@ -417,6 +417,7 @@ Curated list of top AI Tools.
 | Great Work Labs | 31 small task models (moderation, prompt-injection detection, embeddings, rerank, OCR, speech to text) behind one prepaid per-call API, with an MCP server. | [🔗](https://labs.greatwork.company/?ref=top-ai-tools) |
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
+| Kunavo | Paid, prepaid AI model API gateway with per-key usage costs and CSV exports. | [🔗](https://kunavo.com) |
 
 
 ## Gaming, 3D, Motion
