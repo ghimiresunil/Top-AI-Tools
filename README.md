@@ -418,6 +418,7 @@ Curated list of top AI Tools.
 | Great Work Labs | 31 small task models (moderation, prompt-injection detection, embeddings, rerank, OCR, speech to text) behind one prepaid per-call API, with an MCP server. | [🔗](https://labs.greatwork.company/?ref=top-ai-tools) |
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
+| Apify MCP Servers | Five pure-HTTP Streamable HTTP MCP servers & Apify Store APIs for multi-ATS job boards, B2B domain/DNS/tech enrichment, Shopify store intel, technical SEO & llms.txt audits, and Apple App Store/Google Play intelligence (Pay-Per-Event, $0 idle). | [🔗](https://craftcamp1.github.io/apify-mcp-servers/) |
 
 
 ## Gaming, 3D, Motion
