@@ -163,6 +163,7 @@ Curated list of top AI Tools.
 | ChatSweetie | Free AI Girlfriend Chat | [🔗](https://chatsweetie.ai/) |
 | Mistress.to | Femdom Mistress AI, Image/video/text + call. Uncensored, emotional voice, Real domination. | [🔗](https://mistress.to) |
 | Venice | Private and uncensored conversational AI | [🔗](https://venice.ai/) |
+| unbottled.ai | Uncensored AI chat with mainstream, open and uncensored models; you pick the filter level per chat. Free tier, plans from $8. | [🔗](https://unbottled.ai/) |
 | Typer | Free local AI chat for Mac — runs on-device, no account, no cloud, no ads | [🔗](https://typer.space)|
 | [Banana AI](https://bananaai.dev) | All-in-one AI generator for images, videos, music, and chat — multi-provider (Gemini, Replicate, Fal) | Free + Premium |
 
