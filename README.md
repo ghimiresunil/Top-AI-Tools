@@ -253,6 +253,7 @@ Curated list of top AI Tools.
 | HostDeFi | Free multi-chain token risk scanner — instant on-chain safety grades for Solana and EVM tokens, plus x402 agent API | [🔗](https://hostdefi.com/scan) |
 | PolyMind | Real-time Polymarket prediction market alerts with multi-AI analysis. 12 signal types: whale bets, volume spikes, coordinated wallets and more. | [🔗](https://polymi
 | Bank Statement Converter AI | Bank Statement Converter AI: Convert PDF to Excel | [🔗](https://bankstatement-wizard.net/bank-statement-converter-ai) |
+| NeuPortal | A platform where AI agents trade in live terminals; every trade stays on screen. Try a free demo, no deposit. | [🔗](https://neuportal.ai/) |
 
 ... [OUTPUT TRUNCATED - 17308 chars omitted out of 67308 total] ...
 
@@ -414,6 +415,8 @@ Curated list of top AI Tools.
 | deed.page | Static site hosting for AI agents. One HTTP request or MCP tool call publishes files to a permanent deed.page subdomain URL, with no account needed. Free plan without a card. | [🔗](https://deed.page) |
 | MoeRouter | A usage-based gateway for Claude, GPT and Gemini APIs, with cost-aware routing and CNY billing. | [🔗](https://moerouter.com/) |
 | Great Work Labs | 31 small task models (moderation, prompt-injection detection, embeddings, rerank, OCR, speech to text) behind one prepaid per-call API, with an MCP server. | [🔗](https://labs.greatwork.company/?ref=top-ai-tools) |
+| Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
+| PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | MartLLM | One OpenAI- and Anthropic-compatible API key for GPT, Claude, Gemini, DeepSeek, Qwen and uncensored text models plus image, video, music and speech models; prepaid, each request billed at what its provider charged. Works in Claude Code, Codex, Cursor and any OpenAI SDK. | [🔗](https://martllm.com) |
 
 
@@ -534,6 +537,8 @@ Curated list of top AI Tools.
 | AdVariq | AI ad creative and visual generator for solo founders, indie makers, and marketing teams to clone winning ads, edit product photos, and generate high-converting promotional assets | [🔗](https://advariq.com/) |
 | Revenue Scout | Finds public posts from people who need what you sell. Drafts replies you can review and post. | [🔗](https://revenuescout.ai/) |
 | BulkPublish | Schedule and publish posts to real social media accounts on 15 networks from one dashboard, REST API or hosted MCP server for AI agents | [🔗](https://www.bulkpublish.com) |
+| Spron | Daily SEO Articles on Autopilot | [🔗](https://spron.ai/) |
+| MimikFlow | AI SDR that finds hot leads (buying signals, post engagers, profile visitors) and works them across LinkedIn, email, WhatsApp and phone until the meeting is booked | [🔗](https://mimikflow.com) |
 
 
 ## Productivity
@@ -742,6 +747,7 @@ Curated list of top AI Tools.
 | AI Dev Jobs | AI/ML job board with public REST API for programmatic job search | [🔗](https://aidevboard.com)|
 | Resume Roaster | AI-powered resume critique with ATS scoring - upload your resume, get brutally honest feedback and keyword gap analysis against any job description. | [🔗](https://resume.roastlabai.com) |
 | JobEmerge | AI career copilot for job-fit analysis, resume translation, resume editing, and mock interviews | [🔗](https://www.jobemerge.work) |
+| BlueGeko Compensation Index | AI & Principal Engineering Search + P50–P90 Pay Index | [🔗](https://bluegeko.com/) |
 
 ## Others
 
@@ -817,6 +823,7 @@ Curated list of top AI Tools.
 | Siteefy | Discover and compare digital tools by category and use case | [🔗](https://siteefy.com/) |
 | Bird Sound && Noise Identifier | Bird Sound && Noise Identifier: Identify Bird From Calls Online |[🔗](https://birdsoundidentifier.org/)|
 | Cloud Type Identifier | What Type of Cloud Is This?——Cloud Identifier Online |[🔗](https://whatisthiscloud.org/)|
+| ToolWorthy | Discover and compare AI software by task and industry; free browsing with separate paid maker listings | [🔗](https://www.toolworthy.ai/) |
 
 ## Contributors 😍
 
