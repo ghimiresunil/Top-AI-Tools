@@ -138,6 +138,7 @@ Curated list of top AI Tools.
 | PicYep | Create AI photos, images and short videos from text or reference photos | [🔗](https://picyep.com) |
 | PalaPili | Free AI photo enhancer & image editor: unblur faces, upscale to 4K, edit by text prompts, plus cinematic AI video | [🔗](https://palapili.com) |
 | AI Holiday Portraits | AI Christmas family photos made from separate pictures of each person and pet, with a printable 5 x 7 in card; free watermarked preview, one-time galleries from $9 | [🔗](https://aiholidayportraits.com/) |
+| HowAttractiveAmI.org | Free face rating out of 10 from 15 facial proportions, with a PSL rating and golden ratio match |[🔗](https://howattractiveami.org/)|
 
 ## Conversational AI
 
