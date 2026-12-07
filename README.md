@@ -736,6 +736,7 @@ Curated list of top AI Tools.
 |------ | ------------ | :----------: |
 | AICaller.io | AICaller is a simple-to-use automated bulk calling solution that uses the latest Generative AI technology to trigger phone calls for you and get things done. It can do things like lead qualification, data gathering over phone calls, and much more. It comes with a powerful API, low cost pricing and free trial. | [🔗](https://aicaller.io/?ref=v) |
 | CallForMe | Places real phone calls to US and Canadian businesses for you or your agent (remote MCP, REST and a skill) and returns answers and a transcript. $1 per answered call. | [🔗](https://callforme.tel/?ref=top-ai-tools) |
+| HumanCalls | A real, trained person phones a US or Canadian business for you or your AI agent (remote MCP and REST API) and returns typed answers, a summary, the recording and a transcript. $1 per connected minute. | [🔗](https://humancalls.ai/) |
 
 ## HR
 
