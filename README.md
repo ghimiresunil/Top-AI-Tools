@@ -540,6 +540,7 @@ Curated list of top AI Tools.
 | BulkPublish | Schedule and publish posts to real social media accounts on 15 networks from one dashboard, REST API or hosted MCP server for AI agents | [🔗](https://www.bulkpublish.com) |
 | Spron | Daily SEO Articles on Autopilot | [🔗](https://spron.ai/) |
 | MimikFlow | AI SDR that finds hot leads (buying signals, post engagers, profile visitors) and works them across LinkedIn, email, WhatsApp and phone until the meeting is booked | [🔗](https://mimikflow.com) |
+| Improvado AI Agent | Compare ad spend and conversions across connected marketing sources | [🔗](https://improvado.io/products/ai-agent) |
 
 
 ## Productivity
