@@ -540,6 +540,7 @@ Curated list of top AI Tools.
 | BulkPublish | Schedule and publish posts to real social media accounts on 15 networks from one dashboard, REST API or hosted MCP server for AI agents | [🔗](https://www.bulkpublish.com) |
 | Spron | Daily SEO Articles on Autopilot | [🔗](https://spron.ai/) |
 | MimikFlow | AI SDR that finds hot leads (buying signals, post engagers, profile visitors) and works them across LinkedIn, email, WhatsApp and phone until the meeting is booked | [🔗](https://mimikflow.com) |
+| Pipeyield | AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding. | [🔗](https://pipeyield.com/claude?utm_source=directory&utm_content=ghimiresunil) |
 
 
 ## Productivity
