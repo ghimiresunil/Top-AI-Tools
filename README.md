@@ -302,6 +302,7 @@ Curated list of top AI Tools.
 | NoteGPT | Your All-in-One AI Learning Assistant | [🔗](https://notegpt.io/) |
 | DeepPDF | Your AI Research Assistant for Deep Learning | [🔗](https://deeppdf.ai/) |
 | AI Humanizer | Humanize AI Text Online Free – 100% Human Written | [🔗](https://aihumanizer.work/) |
+| EndSchool | AI text humanizer with built-in detection proof — shows Pangram and GPTZero scores before and after rewriting | [🔗](https://endschool.today) |
 | Humanize-Text | Open-source AI text humanizer with a multilingual rewriting pipeline and reproducible examples | [🔗](https://github.com/lynote-ai/humanize-text) |
 | AI Detector | Detect AI text Online Free | [🔗](https://aidetector.cc/) |
 | AI Text Detector | Explainable local AI-text risk analyzer with cautious scoring and short-text guardrails | [🔗](https://github.com/lynote-ai/ai-text-detector) |
