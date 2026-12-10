@@ -425,6 +425,8 @@ Curated list of top AI Tools.
 
 ## Gaming, 3D, Motion
 
+- [PoseLoop](https://poseloop.app/trends) - Browser-based short-form AI video studio turning reference photos into vertical 9:16 trend clips with synced audio.
+
 | Tools | Used for | Link |
 |------ | ------------ | :----------: |
 | Pixel Snapper | Cleanup AI-generated pixel art (free & open source). | [🔗](https://www.spritefusion.com/pixel-snapper)|
