@@ -421,6 +421,7 @@ Curated list of top AI Tools.
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
+| BrewPage | Free hosting for AI agents' output: one POST or remote MCP tool call publishes an HTML page, static site, Markdown, JSON or file to a shareable HTTPS link, no signup or API key. | [🔗](https://brewpage.app/) |
 
 
 ## Gaming, 3D, Motion
