@@ -139,6 +139,7 @@ Curated list of top AI Tools.
 | PalaPili | Free AI photo enhancer & image editor: unblur faces, upscale to 4K, edit by text prompts, plus cinematic AI video | [🔗](https://palapili.com) |
 | AI Holiday Portraits | AI Christmas family photos made from separate pictures of each person and pet, with a printable 5 x 7 in card; free watermarked preview, one-time galleries from $9 | [🔗](https://aiholidayportraits.com/) |
 | Kleo AI | Chat-based AI studio for videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro), voiceovers and music; shows the credit price before each generation | [🔗](https://kleooai.com/) |
+| Voicefinder | Realistic AI text to speech and voiceovers with 800+ voices in 55+ languages (incl. Catalan, Basque and Galician), emotion tags, free plan | [🔗](https://voicefinder.io) |
 
 ## Conversational AI
 
