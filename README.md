@@ -422,6 +422,7 @@ Curated list of top AI Tools.
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
+| Super Agent | One always-on agent for all your computers: send tasks from the web or WeChat/Telegram and it runs Claude Code, Codex and other coding agents on your Mac or Windows machines. Free plan available. | [🔗](https://super-agent.team/) |
 
 
 ## Gaming, 3D, Motion
