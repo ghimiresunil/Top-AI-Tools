@@ -168,6 +168,7 @@ Curated list of top AI Tools.
 | unbottled.ai | Uncensored AI chat with mainstream, open and uncensored models; you pick the filter level per chat. Free tier, plans from $8. | [🔗](https://unbottled.ai/) |
 | Typer | Free local AI chat for Mac — runs on-device, no account, no cloud, no ads | [🔗](https://typer.space)|
 | [Banana AI](https://bananaai.dev) | All-in-one AI generator for images, videos, music, and chat — multi-provider (Gemini, Replicate, Fal) | Free + Premium |
+| Prelulu | Real-time AI video stories: AI roleplay with characters, plus AI video call and AI video chat face to face on a live avatar you can interrupt | [🔗](https://prelulu.ai/ai-video-chat)|
 
 
 ## Design
