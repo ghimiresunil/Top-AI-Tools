@@ -140,6 +140,7 @@ Curated list of top AI Tools.
 | AI Holiday Portraits | AI Christmas family photos made from separate pictures of each person and pet, with a printable 5 x 7 in card; free watermarked preview, one-time galleries from $9 | [🔗](https://aiholidayportraits.com/) |
 | Kleo AI | Chat-based AI studio for videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro), voiceovers and music; shows the credit price before each generation | [🔗](https://kleooai.com/) |
 | ClipReap | Free browser-based AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame layouts (1 free daily video up to 15 min without sign-up; one-time packs from $4.99/60 min) | [🔗](https://freeaiclipper.com/) |
+| VideoTranslator.org | AI video subtitle translator, online bilingual editor, and AI voice dubbing for long videos up to 120 min (2 GB) across 31 languages; includes free [AI SRT Translator](https://videotranslator.org/tools/srt-translator) (50 cues no sign-in / 500 cues free login), 100 signup credits, 2-min preview, and non-expiring packs from $2 | [🔗](https://videotranslator.org/) |
 
 ## Conversational AI
 
