@@ -712,6 +712,7 @@ Curated list of top AI Tools.
 | 8bit Concepts | Free AI research papers on enterprise AI adoption and governance | [🔗](https://8bitconcepts.com)|
 | Court Rules | Free U.S. court rules, judge standing orders and holidays, with an MCP server for AI assistants | [🔗](https://www.courtrules.app/) |
 | KissMyPost | Reddit audience research: semantic subreddit search, audience stats and an MCP server for AI assistants | [🔗](https://kissmypost.com) |
+| Health Vietnam | Evidence-based medical & nutrition reference library (8 live web languages, 15-language GitHub directory), 16 browser-private clinical calculators, 5 SKILL.md agent skills, and a zero-auth Remote MCP server | [🔗](https://github.com/healthvietnam/healthvietnam.com) |
 
 ## Geospatial
 
