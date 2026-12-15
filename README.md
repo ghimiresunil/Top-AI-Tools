@@ -548,6 +548,7 @@ Curated list of top AI Tools.
 | Spron | Daily SEO Articles on Autopilot | [🔗](https://spron.ai/) |
 | MimikFlow | AI SDR that finds hot leads (buying signals, post engagers, profile visitors) and works them across LinkedIn, email, WhatsApp and phone until the meeting is booked | [🔗](https://mimikflow.com) |
 | Lead Scorer MCP | Connects AI agents to a B2B marketing and sales workspace for market monitoring, approved LinkedIn scheduling, prospect qualification, and opportunity tracking. | [🔗](https://lead-scorer.com/mcp-server) |
+| SeedTopic | Self-serve Reddit marketing platform and OpenAPI 3.1 REST API with free real-time AI brand Reddit diagnostics, subreddit rule pre-checks, immediate/scheduled posting, logged-out visibility verification, daily post impression screenshots, and 48h-30d retention auto-refunds. | [🔗](https://seedtopic.com/en/home) |
 
 
 ## Productivity
