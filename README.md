@@ -424,6 +424,7 @@ Curated list of top AI Tools.
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
+| traceroot | Open-source platform that traces AI agent runs, flags failing ones with LLM-judge detectors, and checks fixes with offline evals | [🔗](https://traceroot.ai) |
 
 
 ## Gaming, 3D, Motion
