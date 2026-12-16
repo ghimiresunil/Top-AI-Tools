@@ -36,6 +36,7 @@ Curated list of top AI Tools.
 | Face Swap Video AI | Free Online AI Face Swap for Video & Photo. | [🔗](https://faceswapvideo.io/)|
 | AI Video Summarizer |Turn video into clear summaries online for free. | [🔗](https://aivideosummarizer.io/)|
 | AIImageTranslator | Free Online AI Image Translator Tool. | [🔗](https://aiimagetranslator.io/)|
+| MangaTranslate | AI manga, manhwa, and webtoon translator with vertical OCR, speech-bubble inpainting, and automatic typesetting across 15+ languages (Web, Chrome Extension, Windows & Android; 5 free daily no-signup credits). | [🔗](https://www.mangatranslate.com/) |
 | FaceAI | Free Online AI Face Swap (No Sign Up) | [🔗](https://faceai.art/)|
 | NanoPhoto.AI | Making AI photo editing simple and efficient | [🔗](https://nanophoto.ai)|
 | PortraitLabs.AI | Take photos of yourself using AI and edit images easily | [🔗](https://portraitlabs.ai)|
