@@ -690,6 +690,7 @@ Curated list of top AI Tools.
 | AI Hotlist | Chinese AI tools, models, agents, and AI news hotlist updated every 6 hours | [🔗](https://aihot.bt199.com/)|
 | Not Human Search | Search engine for AI agents, indexing 1,100+ tools by agentic readiness | [🔗](https://nothumansearch.ai)|
 | MeetNewAI | Find AI tools by task and compare recurring free API quotas with one-time signup credits | [🔗](https://meetnewai.com/) |
+| Keenable | Web search and page fetch API for AI agents, with Python and TypeScript SDKs, a CLI and an MCP server | [🔗](https://keenable.ai/) |
 
 ## Research Tools
 
