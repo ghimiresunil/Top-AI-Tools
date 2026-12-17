@@ -326,6 +326,7 @@ Curated list of top AI Tools.
 
 | AIHumanLove | Free AI tools directory with 1,500+ tools, free AI courses for beginners, a 175+ prompt library, and 37 interactive experiments | [🔗](https://aihumanlove.com) |
 | Awesome AI Workflows | Curated list of free and freemium AI tools grouped by beginner workflows, with 17 workflow stacks and an open JSON/CSV dataset | [🔗](https://github.com/Daniyal-Khatri/awesome-ai-workflows) |
+| JLPT Read | Japanese graded reading (JLPT N5–N1) with furigana, audio, and free no-login kanji stroke order, furigana converter & PDF worksheet tools (freemium) | [🔗](https://jlptread.com/) |
 ## Developer
 
 | Tools | Used for | Link |
