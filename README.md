@@ -549,6 +549,7 @@ Curated list of top AI Tools.
 | Spron | Daily SEO Articles on Autopilot | [🔗](https://spron.ai/) |
 | MimikFlow | AI SDR that finds hot leads (buying signals, post engagers, profile visitors) and works them across LinkedIn, email, WhatsApp and phone until the meeting is booked | [🔗](https://mimikflow.com) |
 | Lead Scorer MCP | Connects AI agents to a B2B marketing and sales workspace for market monitoring, approved LinkedIn scheduling, prospect qualification, and opportunity tracking. | [🔗](https://lead-scorer.com/mcp-server) |
+| SpokesX | AI spokesperson and marketing video workspace for founders, lean teams, and agencies with brand spaces, reusable AI actors, prompt-based video creation, pre-publish review, and free no-login credit and script planning tools (paid plans from $49/month) | [🔗](https://www.spokesx.com/) |
 
 
 ## Productivity
