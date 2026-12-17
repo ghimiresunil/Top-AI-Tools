@@ -715,6 +715,7 @@ Curated list of top AI Tools.
 | 8bit Concepts | Free AI research papers on enterprise AI adoption and governance | [🔗](https://8bitconcepts.com)|
 | Court Rules | Free U.S. court rules, judge standing orders and holidays, with an MCP server for AI assistants | [🔗](https://www.courtrules.app/) |
 | KissMyPost | Reddit audience research: semantic subreddit search, audience stats and an MCP server for AI assistants | [🔗](https://kissmypost.com) |
+| [Google Scholar API](https://apify.com/johnvc/google-scholar-api) | Unofficial Google Scholar search for papers, citation formats and author profiles, as a REST API or an MCP server for AI assistants | [🔗](https://apify.com/johnvc/google-scholar-api) |
 
 ## Geospatial
 
