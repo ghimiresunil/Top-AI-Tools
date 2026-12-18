@@ -231,6 +231,7 @@ Curated list of top AI Tools.
 | FontVibe | AI text effect and lettering designs for logos, banners and thumbnails, with 390+ AI fonts and 130+ visual styles. Free to try | [🔗](https://fontvibe.ai/) |
 | RoomLab.app | AI virtual staging, room restyling, decluttering and walkthrough videos for real-estate and interior design photos | [🔗](https://roomlab.app)|
 | 500Toolbox Remove Background | Remove image backgrounds with AI. Runs on your device after a one time download of about 84 MB, and a reduced copy may also be sent to the AI server for a second comparison. | [🔗](https://www.500toolbox.com/tools/image/remove-background) | 
+| Images Upscale | Browser 2x/4x AI image upscaler that preserves 32-bit PNG transparency, supports batch queues up to 50 images with ZIP export, and includes a free local lossless 300/600 DPI print converter | [🔗](https://www.images-upscale.com/en/image-upscaler) |
 
 ## E-commerce
 
