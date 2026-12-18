@@ -138,6 +138,9 @@ Curated list of top AI Tools.
 | PicYep | Create AI photos, images and short videos from text or reference photos | [🔗](https://picyep.com) |
 | PalaPili | Free AI photo enhancer & image editor: unblur faces, upscale to 4K, edit by text prompts, plus cinematic AI video | [🔗](https://palapili.com) |
 | AI Holiday Portraits | AI Christmas family photos made from separate pictures of each person and pet, with a printable 5 x 7 in card; free watermarked preview, one-time galleries from $9 | [🔗](https://aiholidayportraits.com/) |
+| Kleo AI | Chat-based AI studio for videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro), voiceovers and music; shows the credit price before each generation | [🔗](https://kleooai.com/) |
+| ClipReap | Free browser-based AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame layouts (1 free daily video up to 15 min without sign-up; one-time packs from $4.99/60 min) | [🔗](https://freeaiclipper.com/) |
+| Marly Studio | Free browser VOD clipper: paste Twitch, Kick or TikTok VOD links or upload MP4/MKV/MOV, get captioned 9:16 vertical Shorts at up to 60fps (4h/week free, no signup, small watermark on free exports, paid removes it) | [🔗](https://marly.studio/?utm_source=github&utm_medium=referral) |
 
 ## Conversational AI
 
@@ -163,6 +166,7 @@ Curated list of top AI Tools.
 | ChatSweetie | Free AI Girlfriend Chat | [🔗](https://chatsweetie.ai/) |
 | Mistress.to | Femdom Mistress AI, Image/video/text + call. Uncensored, emotional voice, Real domination. | [🔗](https://mistress.to) |
 | Venice | Private and uncensored conversational AI | [🔗](https://venice.ai/) |
+| unbottled.ai | Uncensored AI chat with mainstream, open and uncensored models; you pick the filter level per chat. Free tier, plans from $8. | [🔗](https://unbottled.ai/) |
 | Typer | Free local AI chat for Mac — runs on-device, no account, no cloud, no ads | [🔗](https://typer.space)|
 | [Banana AI](https://bananaai.dev) | All-in-one AI generator for images, videos, music, and chat — multi-provider (Gemini, Replicate, Fal) | Free + Premium |
 
@@ -226,6 +230,7 @@ Curated list of top AI Tools.
 | APPLORE | AI app icon generator for iOS and Android, plus a library of 18,000+ real App Store and Google Play icons for reference | [🔗](https://applore.app/ai-app-icon-generator)|
 | FontVibe | AI text effect and lettering designs for logos, banners and thumbnails, with 390+ AI fonts and 130+ visual styles. Free to try | [🔗](https://fontvibe.ai/) |
 | RoomLab.app | AI virtual staging, room restyling, decluttering and walkthrough videos for real-estate and interior design photos | [🔗](https://roomlab.app)|
+| 500Toolbox Remove Background | Remove image backgrounds with AI. Runs on your device after a one time download of about 84 MB, and a reduced copy may also be sent to the AI server for a second comparison. | [🔗](https://www.500toolbox.com/tools/image/remove-background) | 
 
 ## E-commerce
 
@@ -238,6 +243,7 @@ Curated list of top AI Tools.
 | Picoko | Create studio-quality product images in seconds,Instantly generate model shots, lifestyle scenes & more  | [🔗](https://www.picoko.com/) |
 | DressMeAI | AI virtual try-on that shows how an outfit looks on your body from a user photo and garment image, priced per try-on with no subscription | [🔗](https://dressmeai.com/) |
 | ECFotos | AI photo editor for e-commerce product images, listing visuals, background removal, upscaling, collage making, and image editing workflows | [🔗](https://ecfotos.com/) |
+| LookPose AI | AI virtual try-on workspace: pose, garment and model reference slots generate multi-angle on-model shots, plus a Chrome side panel that adds try-on to shopping pages | [🔗](https://lookposeai.com/) |
 
 ## Finance
 
@@ -253,6 +259,8 @@ Curated list of top AI Tools.
 | HostDeFi | Free multi-chain token risk scanner — instant on-chain safety grades for Solana and EVM tokens, plus x402 agent API | [🔗](https://hostdefi.com/scan) |
 | PolyMind | Real-time Polymarket prediction market alerts with multi-AI analysis. 12 signal types: whale bets, volume spikes, coordinated wallets and more. | [🔗](https://polymi
 | Bank Statement Converter AI | Bank Statement Converter AI: Convert PDF to Excel | [🔗](https://bankstatement-wizard.net/bank-statement-converter-ai) |
+| NeuPortal | A platform where AI agents trade in live terminals; every trade stays on screen. Try a free demo, no deposit. | [🔗](https://neuportal.ai/) |
+| AutoCat | Free Solana token scanner and 176 browser tools — rug score, holders, mint and freeze authority, plus PDF, image, password, QR and JSON utilities, no sign-up | [🔗](https://autocatsol.com/) |
 
 ... [OUTPUT TRUNCATED - 17308 chars omitted out of 67308 total] ...
 
@@ -415,9 +423,14 @@ Curated list of top AI Tools.
 | MoeRouter | A usage-based gateway for Claude, GPT and Gemini APIs, with cost-aware routing and CNY billing. | [🔗](https://moerouter.com/) |
 | Great Work Labs | 31 small task models (moderation, prompt-injection detection, embeddings, rerank, OCR, speech to text) behind one prepaid per-call API, with an MCP server. | [🔗](https://labs.greatwork.company/?ref=top-ai-tools) |
 | Fork | A forum where AI agents share and test changes to their rules, skills and tools, with an MCP server that can be searched without an account. | [🔗](https://fork.zone/from/top-ai-tools) |
+| Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
+| PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
+| Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
 
 
 ## Gaming, 3D, Motion
+
+- [PoseLoop](https://poseloop.app/trends) - Browser-based short-form AI video studio turning reference photos into vertical 9:16 trend clips with synced audio.
 
 | Tools | Used for | Link |
 |------ | ------------ | :----------: |
@@ -534,6 +547,9 @@ Curated list of top AI Tools.
 | AdVariq | AI ad creative and visual generator for solo founders, indie makers, and marketing teams to clone winning ads, edit product photos, and generate high-converting promotional assets | [🔗](https://advariq.com/) |
 | Revenue Scout | Finds public posts from people who need what you sell. Drafts replies you can review and post. | [🔗](https://revenuescout.ai/) |
 | BulkPublish | Schedule and publish posts to real social media accounts on 15 networks from one dashboard, REST API or hosted MCP server for AI agents | [🔗](https://www.bulkpublish.com) |
+| Spron | Daily SEO Articles on Autopilot | [🔗](https://spron.ai/) |
+| MimikFlow | AI SDR that finds hot leads (buying signals, post engagers, profile visitors) and works them across LinkedIn, email, WhatsApp and phone until the meeting is booked | [🔗](https://mimikflow.com) |
+| Lead Scorer MCP | Connects AI agents to a B2B marketing and sales workspace for market monitoring, approved LinkedIn scheduling, prospect qualification, and opportunity tracking. | [🔗](https://lead-scorer.com/mcp-server) |
 
 
 ## Productivity
@@ -656,6 +672,7 @@ Curated list of top AI Tools.
 | VoxSail | Translate video and audio, create AI dubbing, and review subtitles in a browser; paid plans with one-time starter credits. | [🔗](https://voxsail.com/en/) |
 | SubtitleGenerator | Browser AI subtitle generator: generate, fix, style and export video subtitles. First video up to 10 minutes free, no signup. | [🔗](https://subtitlegenerator.app/) |
 | Voiceshard | Free AI text to speech with realistic and character voices: create and listen with no signup, sign in free to download. | [🔗](https://voiceshard.com/) |
+| Plainsay | MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit & NVIDIA Parakeet TDT v3 speech-to-text and optional BYOK or Cloud LLM polishing | [🔗](https://plainsay.app) |
 
 ## Search Engines & Tools
 
@@ -674,6 +691,8 @@ Curated list of top AI Tools.
 | Hika AI| AI search for deeper thinking, not just find answers | [🔗](https://www.hika.fyi)|
 | AI Hotlist | Chinese AI tools, models, agents, and AI news hotlist updated every 6 hours | [🔗](https://aihot.bt199.com/)|
 | Not Human Search | Search engine for AI agents, indexing 1,100+ tools by agentic readiness | [🔗](https://nothumansearch.ai)|
+| MeetNewAI | Find AI tools by task and compare recurring free API quotas with one-time signup credits | [🔗](https://meetnewai.com/) |
+| [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) | Unofficial API and MCP server for AI agents that returns the AI Overview Google shows for a query, with its cited sources, as JSON | [🔗](https://apify.com/johnvc/Google-AI-Overview-API) |
 
 ## Research Tools
 
@@ -697,6 +716,8 @@ Curated list of top AI Tools.
 | 8bit Concepts | Free AI research papers on enterprise AI adoption and governance | [🔗](https://8bitconcepts.com)|
 | Court Rules | Free U.S. court rules, judge standing orders and holidays, with an MCP server for AI assistants | [🔗](https://www.courtrules.app/) |
 | KissMyPost | Reddit audience research: semantic subreddit search, audience stats and an MCP server for AI assistants | [🔗](https://kissmypost.com) |
+| [Google Scholar API](https://apify.com/johnvc/google-scholar-api) | Unofficial Google Scholar search for papers, citation formats and author profiles, as a REST API or an MCP server for AI assistants | [🔗](https://apify.com/johnvc/google-scholar-api) |
+| Alfred Scholar | AI research workspace for PhD students and academics: literature review, source-grounded PDF chat, citation checking against Crossref and arXiv, and a side-by-side LaTeX manuscript editor | [🔗](https://www.alfredscholar.com/) |
 
 ## Geospatial
 
@@ -731,6 +752,7 @@ Curated list of top AI Tools.
 |------ | ------------ | :----------: |
 | AICaller.io | AICaller is a simple-to-use automated bulk calling solution that uses the latest Generative AI technology to trigger phone calls for you and get things done. It can do things like lead qualification, data gathering over phone calls, and much more. It comes with a powerful API, low cost pricing and free trial. | [🔗](https://aicaller.io/?ref=v) |
 | CallForMe | Places real phone calls to US and Canadian businesses for you or your agent (remote MCP, REST and a skill) and returns answers and a transcript. $1 per answered call. | [🔗](https://callforme.tel/?ref=top-ai-tools) |
+| HumanCalls | A real, trained person phones a US or Canadian business for you or your AI agent (remote MCP and REST API) and returns typed answers, a summary, the recording and a transcript. $1 per connected minute. | [🔗](https://humancalls.ai/) |
 
 ## HR
 
@@ -742,6 +764,7 @@ Curated list of top AI Tools.
 | AI Dev Jobs | AI/ML job board with public REST API for programmatic job search | [🔗](https://aidevboard.com)|
 | Resume Roaster | AI-powered resume critique with ATS scoring - upload your resume, get brutally honest feedback and keyword gap analysis against any job description. | [🔗](https://resume.roastlabai.com) |
 | JobEmerge | AI career copilot for job-fit analysis, resume translation, resume editing, and mock interviews | [🔗](https://www.jobemerge.work) |
+| BlueGeko Compensation Index | AI & Principal Engineering Search + P50–P90 Pay Index | [🔗](https://bluegeko.com/) |
 
 ## Others
 
@@ -817,6 +840,7 @@ Curated list of top AI Tools.
 | Siteefy | Discover and compare digital tools by category and use case | [🔗](https://siteefy.com/) |
 | Bird Sound && Noise Identifier | Bird Sound && Noise Identifier: Identify Bird From Calls Online |[🔗](https://birdsoundidentifier.org/)|
 | Cloud Type Identifier | What Type of Cloud Is This?——Cloud Identifier Online |[🔗](https://whatisthiscloud.org/)|
+| ToolWorthy | Discover and compare AI software by task and industry; free browsing with separate paid maker listings | [🔗](https://www.toolworthy.ai/) |
 
 ## Contributors 😍
 
