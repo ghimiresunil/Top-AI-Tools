@@ -421,6 +421,7 @@ Curated list of top AI Tools.
 | Datacircle | Datacircle lists all the GTM APIs. Our MCP server is open to anyone, with no key: add api.datacircle.dev/mcp to Claude, ChatGPT or Cursor. | [🔗](https://datacircle.dev/) |
 | deed.page | Static site hosting for AI agents. One HTTP request or MCP tool call publishes files to a permanent deed.page subdomain URL, with no account needed. Free plan without a card. | [🔗](https://deed.page) |
 | MoeRouter | A usage-based gateway for Claude, GPT and Gemini APIs, with cost-aware routing and CNY billing. | [🔗](https://moerouter.com/) |
+| AI Panel | MIT-licensed, self-hosted AI API gateway and token relay written in Go and React, with OpenAI- and Anthropic-compatible APIs, key-pool failover, rate limits, and prepaid usage billing. | [🔗](https://github.com/ai-dashboad/ai-panel) |
 | Great Work Labs | 31 small task models (moderation, prompt-injection detection, embeddings, rerank, OCR, speech to text) behind one prepaid per-call API, with an MCP server. | [🔗](https://labs.greatwork.company/?ref=top-ai-tools) |
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
