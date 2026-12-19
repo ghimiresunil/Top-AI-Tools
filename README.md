@@ -236,6 +236,7 @@ Curated list of top AI Tools.
 
 | Tools | Used for | Link |
 |------ | ------------ | :----------: |
+| SellVivid | Generate marketplace listing photos and short videos from one product photo | [🔗](https://sellvivid.com) |
 | Lootgod.com | generative ai apparel using print-on-demand | [🔗](https://www.lootgod.com/)|
 | Rupert AI | AI tools for designers and marketers | [🔗](https://www.getrupert.com/)|
 | Zolltarifnummer.com | Find and verify the right 11-digit German customs tariff number | [🔗](https://www.zolltarifnummer.com/)|
