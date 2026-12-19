@@ -452,6 +452,7 @@ Curated list of top AI Tools.
 
 | Tools | Used for | Link |
 |------ | ------------ | :----------: |
+| Momentum AI Managed Agents | Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and multi-location workflow automation with human oversight. | [Link](https://agents.needmomentum.com) |
 | OutreachAgent | Outbound email API for AI agents with multi-step sequences, automated follow-ups, and structured reply webhooks. | [🔗](https://outreachagent.dev/for-agents) |
 | AnswerLens | Audits public B2B SaaS page evidence for AI search and SEO, then maps gaps in pricing, comparison, docs, proof, and trust pages into a fix plan | [🔗](https://app.sfdj.net/) |
 | Mydentify AI Product Read | Reads a public product homepage with AI to report inferred category, audience, value, and unclear facts | [🔗](https://mydentify.com/tools/what-does-ai-think-my-product-is) |
