@@ -261,6 +261,7 @@ Curated list of top AI Tools.
 | Bank Statement Converter AI | Bank Statement Converter AI: Convert PDF to Excel | [🔗](https://bankstatement-wizard.net/bank-statement-converter-ai) |
 | NeuPortal | A platform where AI agents trade in live terminals; every trade stays on screen. Try a free demo, no deposit. | [🔗](https://neuportal.ai/) |
 | AutoCat | Free Solana token scanner and 176 browser tools — rug score, holders, mint and freeze authority, plus PDF, image, password, QR and JSON utilities, no sign-up | [🔗](https://autocatsol.com/) |
+| Points & Stays | Verified travel fine-print audits, true-cost resort & credit-card break-even calculator, keyless CC BY 4.0 JSON/CSV datasets, and Streamable HTTP MCP server for AI agents (live transfer bonuses, tourist taxes, airline bag/delay rules, resort fee waivers) | [🔗](https://pointsandstays.com/) |
 
 ... [OUTPUT TRUNCATED - 17308 chars omitted out of 67308 total] ...
 
