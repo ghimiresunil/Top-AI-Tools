@@ -261,6 +261,7 @@ Curated list of top AI Tools.
 | Bank Statement Converter AI | Bank Statement Converter AI: Convert PDF to Excel | [🔗](https://bankstatement-wizard.net/bank-statement-converter-ai) |
 | NeuPortal | A platform where AI agents trade in live terminals; every trade stays on screen. Try a free demo, no deposit. | [🔗](https://neuportal.ai/) |
 | AutoCat | Free Solana token scanner and 176 browser tools — rug score, holders, mint and freeze authority, plus PDF, image, password, QR and JSON utilities, no sign-up | [🔗](https://autocatsol.com/) |
+| [Earnings Call Transcript API](https://apify.com/johnvc/earnings-call-transcript-api) | Speaker-tagged earnings call transcripts with Q&A pairs and parsed SEC 8-K filings, as a REST API or an MCP server for AI agents | [🔗](https://apify.com/johnvc/earnings-call-transcript-api) |
 
 ... [OUTPUT TRUNCATED - 17308 chars omitted out of 67308 total] ...
 
