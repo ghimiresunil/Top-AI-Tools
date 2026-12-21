@@ -579,6 +579,7 @@ Curated list of top AI Tools.
 | guidde | Magically create video documentation with AI | [🔗](https://www.guidde.com)|
 | Kolega | AI powered employees for Slack and Teams | [🔗](https://kolega.ai)|
 | AI Character for GPT | Free Chrome extension providing one click to curate AI chatbot, including ChatGPT, Google Bard to improve AI responses. | [🔗]([https://kolega.ai](https://chromewebstore.google.com/detail/ai-character-for-gpt/daoeioifimkjegafelcaljboknjkkohh))|
+| editorial | AI proofreading, consistency checks and sourced fact-checks for book-length manuscripts | [🔗](https://editorial.app/) · [Korean](https://editorial.kr/) |
 | Elephas | Personal AI writing assistant for the Mac. | [🔗](https://elephas.app/?ref=Top-AI-Tools) |
 | Lemmy | Autonomous AI Assistant for Work. | [🔗](https://lemmy.co/?ref=Top-AI-Tools) |
 | Google Sheets Formula Generator | Forget about frustrating formulas in Google Sheets. | [🔗](https://bettersheets.co/google-sheets-formula-generator?ref=Top-AI-Tools) |
