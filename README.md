@@ -347,6 +347,7 @@ Curated list of top AI Tools.
 | Keploy | Open source Tool for converting user-traffic to Test Cases and Data Stubs | [🔗](https://keploy.io)|
 | Liner.ai | Creates classification models from your data | [🔗](https://liner.ai/)|
 | Phind | LLM-powered search engine for developers and technical questions | [🔗](https://phind.com/)|
+| Health Vietnam | Evidence-based health & nutrition reference library (8 live web languages, 15-locale directory), 60 free browser-private clinical calculators, 52 health quiz methodologies, 5 `SKILL.md` agent skills, and a zero-auth 12-tool Remote MCP (`https://healthvietnam.com/mcp`; educational reference only) | [🔗](https://github.com/healthvietnam/healthvietnam.com) |
 | Promptable.ai | the ultimate workspace for prompt engineering | [🔗](https://promptable.ai/)|
 | Suppress.js | Building or augmenting backend with AI | [🔗](https://github.com/velocitatem/suppress) |
 | Dystr | AI powered analysis / cloud runtime | [🔗](https://dystr.com)|
