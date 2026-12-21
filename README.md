@@ -141,6 +141,7 @@ Curated list of top AI Tools.
 | Kleo AI | Chat-based AI studio for videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro), voiceovers and music; shows the credit price before each generation | [🔗](https://kleooai.com/) |
 | ClipReap | Free browser-based AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame layouts (1 free daily video up to 15 min without sign-up; one-time packs from $4.99/60 min) | [🔗](https://freeaiclipper.com/) |
 | Marly Studio | Free browser VOD clipper: paste Twitch, Kick or TikTok VOD links or upload MP4/MKV/MOV, get captioned 9:16 vertical Shorts at up to 60fps (4h/week free, no signup, small watermark on free exports, paid removes it) | [🔗](https://marly.studio/?utm_source=github&utm_medium=referral) |
+| Everygen | AI video and image generator with Seedance, Kling, Gemini Omni, Wan and Nano Banana models, also usable from Claude and ChatGPT over MCP. Paid | [🔗](https://everygen.ai) |
 
 ## Conversational AI
 
