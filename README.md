@@ -552,6 +552,7 @@ Curated list of top AI Tools.
 | Lead Scorer MCP | Connects AI agents to a B2B marketing and sales workspace for market monitoring, approved LinkedIn scheduling, prospect qualification, and opportunity tracking. | [🔗](https://lead-scorer.com/mcp-server) |
 
 | traxy | AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound via web or MCP (https://api.traxy.ai/api/v1/mcp), with user approval on every message. | [🔗](https://traxy.ai) |
+| Seonix | Runs a site audit, researches keywords, writes SEO articles in 50+ languages and publishes them on schedule to WordPress, Shopify, Webflow, Ghost or Wix; checks weekly whether ChatGPT and Gemini name the brand | [🔗](https://seonix.ai) |
 
 ## Productivity
 
