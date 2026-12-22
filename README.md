@@ -426,6 +426,7 @@ Curated list of top AI Tools.
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
+| orca-starter | Open-source, zero-terminal plain-Markdown starter playbook and SKILL.md pack for Orca, Claude Code, Codex, Cursor, ChatGPT, Claude, and Gemini with 6 safety red lines, a quota cheat sheet, and persistent Never-Again memory (MIT) | [🔗](https://github.com/Tains-Max/orca-starter) |
 
 
 ## Gaming, 3D, Motion
