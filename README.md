@@ -426,6 +426,7 @@ Curated list of top AI Tools.
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
+| NodeHelix | Hosted OpenAI-compatible API for DeepSeek, GLM and Seed chat models, Seedream images and Seedance video, billed per use from a prepaid rupiah balance topped up by QRIS or bank transfer. | [🔗](https://nodehelix.io/) |
 
 
 ## Gaming, 3D, Motion
