@@ -426,6 +426,7 @@ Curated list of top AI Tools.
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
+| Krut AI | AI app builder that turns a plain-English description into a full-stack Next.js app with Google sign-in and PostgreSQL, published with HTTPS on a krut.ai address or your own domain | [🔗](https://krut.ai/)|
 
 
 ## Gaming, 3D, Motion
