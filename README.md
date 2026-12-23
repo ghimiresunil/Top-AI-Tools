@@ -261,6 +261,7 @@ Curated list of top AI Tools.
 | Bank Statement Converter AI | Bank Statement Converter AI: Convert PDF to Excel | [🔗](https://bankstatement-wizard.net/bank-statement-converter-ai) |
 | NeuPortal | A platform where AI agents trade in live terminals; every trade stays on screen. Try a free demo, no deposit. | [🔗](https://neuportal.ai/) |
 | AutoCat | Free Solana token scanner and 176 browser tools — rug score, holders, mint and freeze authority, plus PDF, image, password, QR and JSON utilities, no sign-up | [🔗](https://autocatsol.com/) |
+| Points & Stays | Verified travel fine-print audits, true-cost resort & credit-card break-even calculator, keyless CC BY 4.0 JSON/CSV datasets, and Streamable HTTP MCP server for AI agents (live transfer bonuses, tourist taxes, airline bag/delay rules, resort fee waivers) | [🔗](https://pointsandstays.com/) |
 
 ... [OUTPUT TRUNCATED - 17308 chars omitted out of 67308 total] ...
 
@@ -425,6 +426,7 @@ Curated list of top AI Tools.
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
+| InstantSite | AI-assisted website builder for US small businesses; free preview, publishing costs $19 a month or $97 a year | [🔗](https://tryinstantsite.com/) |
 | Kunavo | Paid, prepaid AI model API gateway with per-key usage costs and CSV exports. | [🔗](https://kunavo.com) |
 
 
@@ -552,6 +554,7 @@ Curated list of top AI Tools.
 | Lead Scorer MCP | Connects AI agents to a B2B marketing and sales workspace for market monitoring, approved LinkedIn scheduling, prospect qualification, and opportunity tracking. | [🔗](https://lead-scorer.com/mcp-server) |
 
 | traxy | AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound via web or MCP (https://api.traxy.ai/api/v1/mcp), with user approval on every message. | [🔗](https://traxy.ai) |
+| Seonix | Runs a site audit, researches keywords, writes SEO articles in 50+ languages and publishes them on schedule to WordPress, Shopify, Webflow, Ghost or Wix; checks weekly whether ChatGPT and Gemini name the brand | [🔗](https://seonix.ai) |
 
 ## Productivity
 
