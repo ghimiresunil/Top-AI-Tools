@@ -427,6 +427,7 @@ Curated list of top AI Tools.
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
 | InstantSite | AI-assisted website builder for US small businesses; free preview, publishing costs $19 a month or $97 a year | [🔗](https://tryinstantsite.com/) |
+| Free LLM API Hub | Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced, with a no-auth JSON API and CSV | [🔗](https://freellmapihub.com/) |
 
 
 ## Gaming, 3D, Motion
