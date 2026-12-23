@@ -327,6 +327,7 @@ Curated list of top AI Tools.
 
 | AIHumanLove | Free AI tools directory with 1,500+ tools, free AI courses for beginners, a 175+ prompt library, and 37 interactive experiments | [🔗](https://aihumanlove.com) |
 | Awesome AI Workflows | Curated list of free and freemium AI tools grouped by beginner workflows, with 17 workflow stacks and an open JSON/CSV dataset | [🔗](https://github.com/Daniyal-Khatri/awesome-ai-workflows) |
+| PDF AI: Podcast, Notes & Visual Digest | Turns PDFs and study documents into AI audio podcasts, structured study notes, and visual digests on Android (1M+ Google Play installs) and iOS | [🔗](https://sophoninc.com/pdf-ai) |
 ## Developer
 
 | Tools | Used for | Link |
@@ -676,6 +677,8 @@ Curated list of top AI Tools.
 | SubtitleGenerator | Browser AI subtitle generator: generate, fix, style and export video subtitles. First video up to 10 minutes free, no signup. | [🔗](https://subtitlegenerator.app/) |
 | Voiceshard | Free AI text to speech with realistic and character voices: create and listen with no signup, sign in free to download. | [🔗](https://voiceshard.com/) |
 | Plainsay | MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit & NVIDIA Parakeet TDT v3 speech-to-text and optional BYOK or Cloud LLM polishing | [🔗](https://plainsay.app) |
+| Cue by Sophon | Desktop voice workspace for macOS (Apple Silicon notarized) and Windows 11 with push-to-talk dictation, voice coding, consent-first bot-free meeting notes, and on-device Gemma 4 text polishing; free tier available | [🔗](https://heycue.io/) |
+| Cue Office | Unified desktop Office and PDF suite for Windows 11 and macOS supporting free DOCX/XLSX/PPTX/PDF viewing with optional Premium editing, export, AI sidebar, and advanced PDF tools | [🔗](https://cueoffice.ai/) |
 
 ## Search Engines & Tools
 
