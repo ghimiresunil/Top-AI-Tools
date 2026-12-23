@@ -720,6 +720,7 @@ Curated list of top AI Tools.
 | KissMyPost | Reddit audience research: semantic subreddit search, audience stats and an MCP server for AI assistants | [🔗](https://kissmypost.com) |
 | [Google Scholar API](https://apify.com/johnvc/google-scholar-api) | Unofficial Google Scholar search for papers, citation formats and author profiles, as a REST API or an MCP server for AI assistants | [🔗](https://apify.com/johnvc/google-scholar-api) |
 | Alfred Scholar | AI research workspace for PhD students and academics: literature review, source-grounded PDF chat, citation checking against Crossref and arXiv, and a side-by-side LaTeX manuscript editor | [🔗](https://www.alfredscholar.com/) |
+| [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr) | Extracts text from images, screenshots and scanned PDFs with word boxes, as a REST API or an MCP server for AI assistants | [🔗](https://apify.com/getascraper/google-lens-ocr) |
 
 ## Geospatial
 
