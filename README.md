@@ -199,6 +199,7 @@ Curated list of top AI Tools.
 | PlantTattoosAI | Plant and flower tattoo designs generator based on models trained on real plants | [🔗](https://planttattoosai.com/)|
 | AI Brochure Generator | Turn prompts into brochures - fast, polished, and on-brand. | [🔗](https://venngage.com/ai-tools/brochure-generator)
 | Blurbackground AI | Blurbackground.AI is a free online tool to edit background swiftly. | [🔗](https://blurbackground.ai/)
+| Refto | Native macOS visual inspiration & screenshot library with on-device AI color and semantic search | [🔗](https://refto.one/)|
 | AI Chart Generator | Turn messy data into smart, stunning AI-generated charts in seconds | [🔗](https://venngage.com/ai-tools/chart)
 | AI Poster Generator | Create custom posters fast with Venngage’s AI-powered design tool. | [🔗](https://venngage.com/ai-tools/poster-generator)
 | MagicEraser AI | Free online tool to clean up photos instantly | [🔗](https://magiceraser.org/)
