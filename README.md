@@ -677,6 +677,7 @@ Curated list of top AI Tools.
 | SubtitleGenerator | Browser AI subtitle generator: generate, fix, style and export video subtitles. First video up to 10 minutes free, no signup. | [🔗](https://subtitlegenerator.app/) |
 | Voiceshard | Free AI text to speech with realistic and character voices: create and listen with no signup, sign in free to download. | [🔗](https://voiceshard.com/) |
 | Plainsay | MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit & NVIDIA Parakeet TDT v3 speech-to-text and optional BYOK or Cloud LLM polishing | [🔗](https://plainsay.app) |
+| Pagora | Turn PDFs, DOCX, rough PPTX drafts, notes, and numbers (or Google Drive, Notion, and public URLs) into polished slide decks—present live on pagora.page with Presenter View or export native editable .pptx. | [🔗](https://trypagora.com/?utm_source=github&utm_medium=referral&utm_campaign=outreach) |
 
 ## Search Engines & Tools
 
