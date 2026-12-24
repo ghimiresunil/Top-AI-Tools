@@ -441,6 +441,7 @@ Curated list of top AI Tools.
 | Inworld AI | create any character you can imagine | [🔗](https://inworld.ai/)|
 | Auferet | AI game master for solo text adventures and tabletop RPGs, with long-term story memory and your own uploaded lore | [🔗](https://auferet.com/)|
 | Seele AI | No-code AI game maker for creating playable 2D/3D games from text prompts | [🔗](https://www.seeles.ai/)|
+| SpriteSheetGen | AI 2D sprite sheet generator for Godot, Unity, and Phaser with transparent PNG/JSON export, free browser GIF/video converters, and an open-source MCP server. | [🔗](https://spritesheetgen.com/)|
 | Scenario | creating AI-generated game assets | [🔗](https://www.scenario.gg/)|
 | MeshGPT | AI-Powered 3D Model Generation & Optimization | [🔗](https://meshgpt.io/)|
 | [wan 3.0 video](https://wan3pro.video) | Hosted AI video generator for the open Wan series, supporting text-to-video and image-to-video workflows | [🔗](https://wan3pro.video) |
