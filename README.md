@@ -654,6 +654,7 @@ Curated list of top AI Tools.
 | Audio Converter | Convert Audio to Text Online Free | [🔗](https://audioconverter.ai/) |
 | TikTok Transcript | Extract TikTok subtitles and download transcripts in SRT or TXT. | [🔗](https://tiktoktranscript.org/) |
 | Videosays | Turn public social video links into transcripts and timestamped subtitles | [🔗](https://videosays.com/) |
+| NeverUpload | Free audio and video to text on your device, no upload or signup | [🔗](https://neverupload.ai/tools/audio-to-text) |
 | My Passion AI | AI-powered quiz to find your passion career path | [🔗](https://mypassion.ai) |
 | Worklytics | Analytics on AI and Productivity | [🔗](https://www.worklytics.co/) |
 | Voibe | Fast, private, on device AI voice dictation app for Mac | [🔗](https://www.getvoibe.com) |
