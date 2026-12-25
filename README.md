@@ -430,6 +430,7 @@ Curated list of top AI Tools.
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
 | InstantSite | AI-assisted website builder for US small businesses; free preview, publishing costs $19 a month or $97 a year | [🔗](https://tryinstantsite.com/) |
+| RedactMint | Free browser-only AI prompt and log PII redactor that masks emails, API keys, JWTs, credit cards, SSNs, CSVs, and .env files before pasting into ChatGPT or Claude, with zero upload and local reversible restore. | [🔗](https://redactmint.pages.dev) |
 
 
 ## Gaming, 3D, Motion
