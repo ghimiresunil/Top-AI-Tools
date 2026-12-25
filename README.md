@@ -701,6 +701,7 @@ Curated list of top AI Tools.
 | MeetNewAI | Find AI tools by task and compare recurring free API quotas with one-time signup credits | [🔗](https://meetnewai.com/) |
 | [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) | Unofficial API and MCP server for AI agents that returns the AI Overview Google shows for a query, with its cited sources, as JSON | [🔗](https://apify.com/johnvc/Google-AI-Overview-API) |
 | [SearchApi](https://www.searchapi.io) | Real-time search results API for Google, Bing, YouTube, Amazon and other engines, with a hosted MCP server for AI agents | [🔗](https://www.searchapi.io) |
+| Keenable | Web search and page fetch API for AI agents, with Python and TypeScript SDKs, a CLI and an MCP server | [🔗](https://keenable.ai/) |
 
 ## Research Tools
 
