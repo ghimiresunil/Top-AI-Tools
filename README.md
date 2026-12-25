@@ -726,6 +726,7 @@ Curated list of top AI Tools.
 | KissMyPost | Reddit audience research: semantic subreddit search, audience stats and an MCP server for AI assistants | [🔗](https://kissmypost.com) |
 | [Google Scholar API](https://apify.com/johnvc/google-scholar-api) | Unofficial Google Scholar search for papers, citation formats and author profiles, as a REST API or an MCP server for AI assistants | [🔗](https://apify.com/johnvc/google-scholar-api) |
 | Alfred Scholar | AI research workspace for PhD students and academics: literature review, source-grounded PDF chat, citation checking against Crossref and arXiv, and a side-by-side LaTeX manuscript editor | [🔗](https://www.alfredscholar.com/) |
+| THE EYE Citation Verifier | Free no-login academic DOI and citation verifier that checks references against live Crossref and OpenAlex registries, flags retracted or nonexistent DOIs, detects BibTeX metadata drift, and exports APA 7th, IEEE, and BibTeX | [🔗](https://app.anagumai.com/free-tools/citation-verifier) |
 
 ## Geospatial
 
