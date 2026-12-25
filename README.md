@@ -21,6 +21,9 @@ Curated list of top AI Tools.
 
 | Tools | Used for | Link |
 |------ | ------------ | :----------: |
+| PostEverywhere | Cross-platform AI social media scheduler and content workflow tool for publishing across X, LinkedIn, TikTok, Instagram, and YouTube. | [Link](https://posteverywhere.ai) |
+| MakeAIVideo | Browser-based AI video generator for creating short-form marketing and social videos from prompts and scripts. | [Link](https://makeaivideo.ai) |
+| CRM for Agents | AI-native CRM designed for sales teams and real estate/insurance agents to manage leads, pipelines, and automated follow-ups. | [Link](https://crmforagents.ai) |
 | Wan3Video | Independent browser-based Wan 3.0 text-to-video and image-to-video generator with prompt guides and model comparisons | Free + Premium |
 | DoreArt AI | AI music generator for creating original songs, vocals, lyrics, and instrumental tracks from text prompts | [🔗](https://doreartai.com) |
 | AI Dog Generator | Create AI-generated dog photos or transform your own dog into a variety of artistic styles | [🔗](https://aidoggenerator.com) |
