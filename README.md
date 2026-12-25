@@ -141,6 +141,8 @@ Curated list of top AI Tools.
 | Kleo AI | Chat-based AI studio for videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro), voiceovers and music; shows the credit price before each generation | [🔗](https://kleooai.com/) |
 | ClipReap | Free browser-based AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame layouts (1 free daily video up to 15 min without sign-up; one-time packs from $4.99/60 min) | [🔗](https://freeaiclipper.com/) |
 | Marly Studio | Free browser VOD clipper: paste Twitch, Kick or TikTok VOD links or upload MP4/MKV/MOV, get captioned 9:16 vertical Shorts at up to 60fps (4h/week free, no signup, small watermark on free exports, paid removes it) | [🔗](https://marly.studio/?utm_source=github&utm_medium=referral) |
+| LynxFlow | Curated bilingual directory of 410 AI tools across 20 categories with daily link checks and open JSON API | [🔗](https://www.lynxflow.co/) |
+| Sekans | AI video editor for Windows 10/11 for streams, gameplay and podcasts: cuts silences and lists every cut with its reason so it can be restored, suggests highlights and chapters, writes subtitles (free version without watermark + paid Premium) | [🔗](https://sekansmedia.com/?lang=en) |
 
 ## Conversational AI
 
@@ -261,6 +263,7 @@ Curated list of top AI Tools.
 | Bank Statement Converter AI | Bank Statement Converter AI: Convert PDF to Excel | [🔗](https://bankstatement-wizard.net/bank-statement-converter-ai) |
 | NeuPortal | A platform where AI agents trade in live terminals; every trade stays on screen. Try a free demo, no deposit. | [🔗](https://neuportal.ai/) |
 | AutoCat | Free Solana token scanner and 176 browser tools — rug score, holders, mint and freeze authority, plus PDF, image, password, QR and JSON utilities, no sign-up | [🔗](https://autocatsol.com/) |
+| Points & Stays | Verified travel fine-print audits, true-cost resort & credit-card break-even calculator, keyless CC BY 4.0 JSON/CSV datasets, and Streamable HTTP MCP server for AI agents (live transfer bonuses, tourist taxes, airline bag/delay rules, resort fee waivers) | [🔗](https://pointsandstays.com/) |
 
 ... [OUTPUT TRUNCATED - 17308 chars omitted out of 67308 total] ...
 
@@ -326,6 +329,7 @@ Curated list of top AI Tools.
 
 | AIHumanLove | Free AI tools directory with 1,500+ tools, free AI courses for beginners, a 175+ prompt library, and 37 interactive experiments | [🔗](https://aihumanlove.com) |
 | Awesome AI Workflows | Curated list of free and freemium AI tools grouped by beginner workflows, with 17 workflow stacks and an open JSON/CSV dataset | [🔗](https://github.com/Daniyal-Khatri/awesome-ai-workflows) |
+| Gauss Class (高斯课堂) | AI tutoring for junior-high math focused on geometry: one photographed problem becomes a lesson with synchronized voice, whiteboard and dynamic geometry, with follow-up questions | [🔗](https://ai-teacher.me/) |
 ## Developer
 
 | Tools | Used for | Link |
@@ -425,6 +429,7 @@ Curated list of top AI Tools.
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
+| InstantSite | AI-assisted website builder for US small businesses; free preview, publishing costs $19 a month or $97 a year | [🔗](https://tryinstantsite.com/) |
 
 
 ## Gaming, 3D, Motion
@@ -447,6 +452,7 @@ Curated list of top AI Tools.
 | Image3D AI | All-in-one AI 3D platform integrating multiple AI 3D models with image-to-3D generation, AI texturing, retopology, UV unwrapping, and model splitting tools | [🔗](https://www.aiimageto3d.com/) |
 | Summoned Games | Build browser games by describing them to an MCP coding agent; hosting, leaderboards, saves and multiplayer are included | [🔗](https://summoned.games)|
 | 3D-Agent | Paid Blender AI agent and AI 3D model generator: text-to-3D modeling with clean quad topology, AI retopology, UVs, rigging, animation and rendering in your open Blender scene; exports OBJ/FBX/GLB/USDZ/STL | [🔗](https://3d-agent.com/blender-ai)|
+| Forma3D | Turn one or multiple photos of an object into a 3D model and export GLB for Blender or STL for printing. | [🔗](https://phototo3dmodels.com/) |
 
 ## Sales/Marketing
 
@@ -550,6 +556,8 @@ Curated list of top AI Tools.
 | MimikFlow | AI SDR that finds hot leads (buying signals, post engagers, profile visitors) and works them across LinkedIn, email, WhatsApp and phone until the meeting is booked | [🔗](https://mimikflow.com) |
 | Lead Scorer MCP | Connects AI agents to a B2B marketing and sales workspace for market monitoring, approved LinkedIn scheduling, prospect qualification, and opportunity tracking. | [🔗](https://lead-scorer.com/mcp-server) |
 
+| traxy | AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound via web or MCP (https://api.traxy.ai/api/v1/mcp), with user approval on every message. | [🔗](https://traxy.ai) |
+| Seonix | Runs a site audit, researches keywords, writes SEO articles in 50+ languages and publishes them on schedule to WordPress, Shopify, Webflow, Ghost or Wix; checks weekly whether ChatGPT and Gemini name the brand | [🔗](https://seonix.ai) |
 
 ## Productivity
 
@@ -692,6 +700,7 @@ Curated list of top AI Tools.
 | Not Human Search | Search engine for AI agents, indexing 1,100+ tools by agentic readiness | [🔗](https://nothumansearch.ai)|
 | MeetNewAI | Find AI tools by task and compare recurring free API quotas with one-time signup credits | [🔗](https://meetnewai.com/) |
 | [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) | Unofficial API and MCP server for AI agents that returns the AI Overview Google shows for a query, with its cited sources, as JSON | [🔗](https://apify.com/johnvc/Google-AI-Overview-API) |
+| [SearchApi](https://www.searchapi.io) | Real-time search results API for Google, Bing, YouTube, Amazon and other engines, with a hosted MCP server for AI agents | [🔗](https://www.searchapi.io) |
 | Keenable | Web search and page fetch API for AI agents, with Python and TypeScript SDKs, a CLI and an MCP server | [🔗](https://keenable.ai/) |
 
 ## Research Tools
@@ -716,6 +725,8 @@ Curated list of top AI Tools.
 | 8bit Concepts | Free AI research papers on enterprise AI adoption and governance | [🔗](https://8bitconcepts.com)|
 | Court Rules | Free U.S. court rules, judge standing orders and holidays, with an MCP server for AI assistants | [🔗](https://www.courtrules.app/) |
 | KissMyPost | Reddit audience research: semantic subreddit search, audience stats and an MCP server for AI assistants | [🔗](https://kissmypost.com) |
+| [Google Scholar API](https://apify.com/johnvc/google-scholar-api) | Unofficial Google Scholar search for papers, citation formats and author profiles, as a REST API or an MCP server for AI assistants | [🔗](https://apify.com/johnvc/google-scholar-api) |
+| Alfred Scholar | AI research workspace for PhD students and academics: literature review, source-grounded PDF chat, citation checking against Crossref and arXiv, and a side-by-side LaTeX manuscript editor | [🔗](https://www.alfredscholar.com/) |
 
 ## Geospatial
 
