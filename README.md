@@ -329,6 +329,7 @@ Curated list of top AI Tools.
 
 | AIHumanLove | Free AI tools directory with 1,500+ tools, free AI courses for beginners, a 175+ prompt library, and 37 interactive experiments | [🔗](https://aihumanlove.com) |
 | Awesome AI Workflows | Curated list of free and freemium AI tools grouped by beginner workflows, with 17 workflow stacks and an open JSON/CSV dataset | [🔗](https://github.com/Daniyal-Khatri/awesome-ai-workflows) |
+| Gauss Class (高斯课堂) | AI tutoring for junior-high math focused on geometry: one photographed problem becomes a lesson with synchronized voice, whiteboard and dynamic geometry, with follow-up questions | [🔗](https://ai-teacher.me/) |
 ## Developer
 
 | Tools | Used for | Link |
