@@ -186,6 +186,7 @@ Curated list of top AI Tools.
 | Magic Eraser | Removing unwanted elements from images | [🔗](https://www.magiceraser.io/)|
 | bigJPG | Increasing image resolution | [🔗](https://bigjpg.com/)|
 | Profile Pic Maker | Creating profile pictures | [🔗](https://pfpmaker.com/)|
+| SelfieForge | AI professional headshot and profile picture generator (3 free previews, no subscription) | [🔗](https://selfieforge.com/) |
 | Musicfy | Create AI covers of your favorite songs in seconds | [🔗](https://www.musicfy.lol/)
 | Room Reinvented | Transform your room effortlessly with Room Reinvented! Upload a photo and let AI create over 30 stunning interior styles. Elevate your space today. | [🔗](https://roomreinvented.com)
 | Unwatermark | Easily remove watermarks with advanced AI image recognition technology | [🔗](https://unwatermark.ai/)|
