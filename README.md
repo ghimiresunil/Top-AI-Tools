@@ -142,6 +142,7 @@ Curated list of top AI Tools.
 | ClipReap | Free browser-based AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame layouts (1 free daily video up to 15 min without sign-up; one-time packs from $4.99/60 min) | [🔗](https://freeaiclipper.com/) |
 | Marly Studio | Free browser VOD clipper: paste Twitch, Kick or TikTok VOD links or upload MP4/MKV/MOV, get captioned 9:16 vertical Shorts at up to 60fps (4h/week free, no signup, small watermark on free exports, paid removes it) | [🔗](https://marly.studio/?utm_source=github&utm_medium=referral) |
 | LynxFlow | Curated bilingual directory of 410 AI tools across 20 categories with daily link checks and open JSON API | [🔗](https://www.lynxflow.co/) |
+| Sekans | AI video editor for Windows 10/11 for streams, gameplay and podcasts: cuts silences and lists every cut with its reason so it can be restored, suggests highlights and chapters, writes subtitles (free version without watermark + paid Premium) | [🔗](https://sekansmedia.com/?lang=en) |
 
 ## Conversational AI
 
