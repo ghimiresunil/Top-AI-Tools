@@ -37,6 +37,7 @@ Curated list of top AI Tools.
 | AI Video Summarizer |Turn video into clear summaries online for free. | [🔗](https://aivideosummarizer.io/)|
 | AIImageTranslator | Free Online AI Image Translator Tool. | [🔗](https://aiimagetranslator.io/)|
 | FaceAI | Free Online AI Face Swap (No Sign Up) | [🔗](https://faceai.art/)|
+| LiveFaceSwapAI | Real-time AI face swap for your webcam, in the browser; free credits to start, paid plans | [🔗](https://livefaceswapai.app) |
 | NanoPhoto.AI | Making AI photo editing simple and efficient | [🔗](https://nanophoto.ai)|
 | PortraitLabs.AI | Take photos of yourself using AI and edit images easily | [🔗](https://portraitlabs.ai)|
 | Lunalisa | AI creative workspace for product photos, marketing posters, and white-background listing images, with image-to-video across 13 image and 22 video models | [🔗](https://luna-lisa.art)|
