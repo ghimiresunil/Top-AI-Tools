@@ -680,6 +680,7 @@ Curated list of top AI Tools.
 | SubtitleGenerator | Browser AI subtitle generator: generate, fix, style and export video subtitles. First video up to 10 minutes free, no signup. | [🔗](https://subtitlegenerator.app/) |
 | Voiceshard | Free AI text to speech with realistic and character voices: create and listen with no signup, sign in free to download. | [🔗](https://voiceshard.com/) |
 | Plainsay | MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit & NVIDIA Parakeet TDT v3 speech-to-text and optional BYOK or Cloud LLM polishing | [🔗](https://plainsay.app) |
+| OmegaStar | Open source desktop app for building AI agents: describe who you'd hire, teach them in conversation, and they do routine work such as a weekly report. Setup needs Claude Code, and agents can then run on Claude Code or Codex. | [🔗](https://github.com/itsfutsy/OmegaStar) |
 
 ## Search Engines & Tools
 
