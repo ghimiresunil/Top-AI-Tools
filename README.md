@@ -430,6 +430,7 @@ Curated list of top AI Tools.
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
 | InstantSite | AI-assisted website builder for US small businesses; free preview, publishing costs $19 a month or $97 a year | [🔗](https://tryinstantsite.com/) |
+| Apidly Cloud | Managed GPU servers for AI work, billed by the second from prepaid credit, with a REST API, CLI and MCP server. | [🔗](https://apidly.com/) |
 
 
 ## Gaming, 3D, Motion
