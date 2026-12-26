@@ -143,6 +143,7 @@ Curated list of top AI Tools.
 | Marly Studio | Free browser VOD clipper: paste Twitch, Kick or TikTok VOD links or upload MP4/MKV/MOV, get captioned 9:16 vertical Shorts at up to 60fps (4h/week free, no signup, small watermark on free exports, paid removes it) | [🔗](https://marly.studio/?utm_source=github&utm_medium=referral) |
 | LynxFlow | Curated bilingual directory of 410 AI tools across 20 categories with daily link checks and open JSON API | [🔗](https://www.lynxflow.co/) |
 | Sekans | AI video editor for Windows 10/11 for streams, gameplay and podcasts: cuts silences and lists every cut with its reason so it can be restored, suggests highlights and chapters, writes subtitles (free version without watermark + paid Premium) | [🔗](https://sekansmedia.com/?lang=en) |
+| Carousel Studio | $19 once for the first 100 customers, then $49 (lifetime licence, no subscription): Mac and Windows app that researches a topic and designs a 3–8 slide on-brand Instagram carousel plus a 9:16 reel, with an SEO caption and per-slide alt text; bring your own Gemini or OpenRouter key (7-day free trial) | [🔗](https://carousel-studio.richexplorer.com/) |
 
 ## Conversational AI
 
