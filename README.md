@@ -849,6 +849,7 @@ Curated list of top AI Tools.
 | Bird Sound && Noise Identifier | Bird Sound && Noise Identifier: Identify Bird From Calls Online |[🔗](https://birdsoundidentifier.org/)|
 | Cloud Type Identifier | What Type of Cloud Is This?——Cloud Identifier Online |[🔗](https://whatisthiscloud.org/)|
 | ToolWorthy | Discover and compare AI software by task and industry; free browsing with separate paid maker listings | [🔗](https://www.toolworthy.ai/) |
+| TechWorld AI Tools | Directory of 1,936 AI tools with free, free plan or paid labels, plus guides with dated hands-on tests | [🔗](https://techworldaitools.com/) |
 
 ## Contributors 😍
 
