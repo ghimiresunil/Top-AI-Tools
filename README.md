@@ -250,6 +250,7 @@ Curated list of top AI Tools.
 ## Finance
 
 | Tools | Used for | Link |
+| Shuka Planet | Compare AI subscription prices (ChatGPT Plus, Claude, Gemini, Grok) across sellers in CNY, with warranty terms and check dates | [🔗](https://shukaplanet.com/) |
 |------ | ------------ | :----------: |
 | GetCount | AI-powered accounting for small businesses | [🔗](https://getcount.com) |
 | Wallet Finder AI | Defi wallets and tokens analytics information | [🔗](https://www.walletfinder.ai/) |
