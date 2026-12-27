@@ -431,6 +431,7 @@ Curated list of top AI Tools.
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
 | InstantSite | AI-assisted website builder for US small businesses; free preview, publishing costs $19 a month or $97 a year | [🔗](https://tryinstantsite.com/) |
+| SuZhe AI Pricing MCP | Free, zero-auth, read-only open-source MCP server (MIT / CC BY 4.0) comparing live LLM API token rates (>272K context-cliff multipliers, Anthropic prompt-cache breakevens), subscription plans, 15-min uptime, and 28 error diagnostics via Streamable HTTP (`https://suzhe.ai/mcp`) or `uvx suzhe-ai-pricing` | [🔗](https://github.com/suzhe-ai/ai-pricing-mcp) |
 
 
 ## Gaming, 3D, Motion
