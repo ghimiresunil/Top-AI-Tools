@@ -145,6 +145,7 @@ Curated list of top AI Tools.
 | LynxFlow | Curated bilingual directory of 410 AI tools across 20 categories with daily link checks and open JSON API | [🔗](https://www.lynxflow.co/) |
 | Sekans | AI video editor for Windows 10/11 for streams, gameplay and podcasts: cuts silences and lists every cut with its reason so it can be restored, suggests highlights and chapters, writes subtitles (free version without watermark + paid Premium) | [🔗](https://sekansmedia.com/?lang=en) |
 | ModelVid | Generate video clips from text and extract prompts from reference videos | [🔗](https://modelvid.com) |
+| Artistik | Turns a written idea into a book, audiobook, podcast, comic, song or short video. | [🔗](https://artistik.ai) |
 
 ## Conversational AI
 
