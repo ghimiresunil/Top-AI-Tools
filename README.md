@@ -661,6 +661,7 @@ Curated list of top AI Tools.
 | My Passion AI | AI-powered quiz to find your passion career path | [🔗](https://mypassion.ai) |
 | Worklytics | Analytics on AI and Productivity | [🔗](https://www.worklytics.co/) |
 | Voibe | Fast, private, on device AI voice dictation app for Mac | [🔗](https://www.getvoibe.com) |
+| Take Dictation | Speak English directly into Mac text fields. Recognition and cleanup run on Apple silicon Macs with macOS 26 or later. Includes a 14-day trial with no card required. | [🔗](https://takedictation.com/) |
 | Tubetranscript | YouTube Transcript Generator | [🔗](https://www.tubetranscript.com/) |
 | SENTENCIFY | AI Free Paraphrasing Tool | [🔗](https://www.sentencify.ai/en/) |
 | HumanTone | Transform AI Text into Human, High-Performing Content | [🔗](https://humantone.io/) |
