@@ -108,6 +108,7 @@ Curated list of top AI Tools.
 | ClipSpeedAI | AI-powered video clipping that automatically finds highlight moments from long-form videos for streamers and creators | [🔗](https://clipspeed.ai) |
 | CreatorSkills | Marketplace for AI skills (prompt instruction packages) targeting content creators — installs into Claude, ChatGPT, and 20+ AI agents | [🔗](https://creatorskills.co) |
 | Prefactor | AI agent runtime control plane for visibility and governance | [🔗](https://prefactor.tech/) |
+| AIGC Ultra Prompt | Write video prompts and timed shot lists from a scene description or adapt the camera direction of a gallery example. | [🔗](https://prompt.aigcultra.com/ai-video-prompt-generator) |
 | TubePrompter | Convert any video into AI-ready prompts for Sora, Midjourney, Runway, and more | [🔗](https://tubeprompter.com/) |
 | Blipix PRO | Generate Viral faceless videos on Auto-Pilot. | [🔗](https://blipix.pro/)
 | Woopicx | AI-powered image search engine with 100,000+ free icons, illustrations, and 3D assets | [🔗](https://woopicx.com/) |
@@ -141,6 +142,9 @@ Curated list of top AI Tools.
 | Kleo AI | Chat-based AI studio for videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro), voiceovers and music; shows the credit price before each generation | [🔗](https://kleooai.com/) |
 | ClipReap | Free browser-based AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame layouts (1 free daily video up to 15 min without sign-up; one-time packs from $4.99/60 min) | [🔗](https://freeaiclipper.com/) |
 | Marly Studio | Free browser VOD clipper: paste Twitch, Kick or TikTok VOD links or upload MP4/MKV/MOV, get captioned 9:16 vertical Shorts at up to 60fps (4h/week free, no signup, small watermark on free exports, paid removes it) | [🔗](https://marly.studio/?utm_source=github&utm_medium=referral) |
+| LynxFlow | Curated bilingual directory of 410 AI tools across 20 categories with daily link checks and open JSON API | [🔗](https://www.lynxflow.co/) |
+| Sekans | AI video editor for Windows 10/11 for streams, gameplay and podcasts: cuts silences and lists every cut with its reason so it can be restored, suggests highlights and chapters, writes subtitles (free version without watermark + paid Premium) | [🔗](https://sekansmedia.com/?lang=en) |
+| ModelVid | Generate video clips from text and extract prompts from reference videos | [🔗](https://modelvid.com) |
 
 ## Conversational AI
 
@@ -327,6 +331,7 @@ Curated list of top AI Tools.
 
 | AIHumanLove | Free AI tools directory with 1,500+ tools, free AI courses for beginners, a 175+ prompt library, and 37 interactive experiments | [🔗](https://aihumanlove.com) |
 | Awesome AI Workflows | Curated list of free and freemium AI tools grouped by beginner workflows, with 17 workflow stacks and an open JSON/CSV dataset | [🔗](https://github.com/Daniyal-Khatri/awesome-ai-workflows) |
+| Gauss Class (高斯课堂) | AI tutoring for junior-high math focused on geometry: one photographed problem becomes a lesson with synchronized voice, whiteboard and dynamic geometry, with follow-up questions | [🔗](https://ai-teacher.me/) |
 ## Developer
 
 | Tools | Used for | Link |
@@ -428,6 +433,7 @@ Curated list of top AI Tools.
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
 | InstantSite | AI-assisted website builder for US small businesses; free preview, publishing costs $19 a month or $97 a year | [🔗](https://tryinstantsite.com/) |
 | Kunavo | Paid, prepaid AI model API gateway with per-key usage costs and CSV exports. | [🔗](https://kunavo.com) |
+| SuZhe AI Pricing MCP | Free, zero-auth, read-only open-source MCP server (MIT / CC BY 4.0) comparing live LLM API token rates (>272K context-cliff multipliers, Anthropic prompt-cache breakevens), subscription plans, 15-min uptime, and 28 error diagnostics via Streamable HTTP (`https://suzhe.ai/mcp`) or `uvx suzhe-ai-pricing` | [🔗](https://github.com/suzhe-ai/ai-pricing-mcp) |
 
 
 ## Gaming, 3D, Motion
@@ -450,6 +456,7 @@ Curated list of top AI Tools.
 | Image3D AI | All-in-one AI 3D platform integrating multiple AI 3D models with image-to-3D generation, AI texturing, retopology, UV unwrapping, and model splitting tools | [🔗](https://www.aiimageto3d.com/) |
 | Summoned Games | Build browser games by describing them to an MCP coding agent; hosting, leaderboards, saves and multiplayer are included | [🔗](https://summoned.games)|
 | 3D-Agent | Paid Blender AI agent and AI 3D model generator: text-to-3D modeling with clean quad topology, AI retopology, UVs, rigging, animation and rendering in your open Blender scene; exports OBJ/FBX/GLB/USDZ/STL | [🔗](https://3d-agent.com/blender-ai)|
+| Forma3D | Turn one or multiple photos of an object into a 3D model and export GLB for Blender or STL for printing. | [🔗](https://phototo3dmodels.com/) |
 
 ## Sales/Marketing
 
@@ -697,6 +704,7 @@ Curated list of top AI Tools.
 | Not Human Search | Search engine for AI agents, indexing 1,100+ tools by agentic readiness | [🔗](https://nothumansearch.ai)|
 | MeetNewAI | Find AI tools by task and compare recurring free API quotas with one-time signup credits | [🔗](https://meetnewai.com/) |
 | [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) | Unofficial API and MCP server for AI agents that returns the AI Overview Google shows for a query, with its cited sources, as JSON | [🔗](https://apify.com/johnvc/Google-AI-Overview-API) |
+| [SearchApi](https://www.searchapi.io) | Real-time search results API for Google, Bing, YouTube, Amazon and other engines, with a hosted MCP server for AI agents | [🔗](https://www.searchapi.io) |
 
 ## Research Tools
 
@@ -712,6 +720,7 @@ Curated list of top AI Tools.
 | Compass | AI-driven answers to SaaS research questions | [🔗](https://www.getwhys.io/compass) |
 | MuckBrass | Find & Validate Startup Ideas | [🔗](https://www.muckbrass.com) |
 | IdeaHunter | AI research for demand-backed app and micro-SaaS ideas | [🔗](https://ideahunter.today) |
+| ProfitSearcher | Check dated pricing and revenue snapshots for AI tools against linked sources and export a Markdown brief. | [🔗](https://www.profitsearcher.com/en/reports) |
 | Phind | An AI search engine, using multi-step reasoning to find the answer & generative UI to present it in a beautiful and interactive way.| [🔗](https://www.phind.com/)|
 | DeepResearch-Agent | An OpenAI-like DeepResearch agent that plans and thinks, equipped with a beautiful frontend (UI). | [🔗](https://github.com/Parveshiiii/Deepresearch-Agent) |
 |AI Conference Deadline | AI/ML conference deadline tracker| [🔗](https://www.aiconferenceddl.com/)|
