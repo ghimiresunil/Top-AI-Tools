@@ -558,6 +558,7 @@ Curated list of top AI Tools.
 | Spron | Daily SEO Articles on Autopilot | [🔗](https://spron.ai/) |
 | MimikFlow | AI SDR that finds hot leads (buying signals, post engagers, profile visitors) and works them across LinkedIn, email, WhatsApp and phone until the meeting is booked | [🔗](https://mimikflow.com) |
 | Lead Scorer MCP | Connects AI agents to a B2B marketing and sales workspace for market monitoring, approved LinkedIn scheduling, prospect qualification, and opportunity tracking. | [🔗](https://lead-scorer.com/mcp-server) |
+| Grades.com | Review management for businesses: reviews from Google, Facebook, BBB and other sites in one inbox, AI reply drafts, review requests, widgets, and AI Reputation (what ChatGPT, Gemini, Perplexity and Claude say about a business) | [🔗](https://www.grades.com) |
 
 | traxy | AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound via web or MCP (https://api.traxy.ai/api/v1/mcp), with user approval on every message. | [🔗](https://traxy.ai) |
 | Seonix | Runs a site audit, researches keywords, writes SEO articles in 50+ languages and publishes them on schedule to WordPress, Shopify, Webflow, Ghost or Wix; checks weekly whether ChatGPT and Gemini name the brand | [🔗](https://seonix.ai) |
