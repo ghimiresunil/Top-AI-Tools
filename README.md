@@ -108,6 +108,7 @@ Curated list of top AI Tools.
 | ClipSpeedAI | AI-powered video clipping that automatically finds highlight moments from long-form videos for streamers and creators | [🔗](https://clipspeed.ai) |
 | CreatorSkills | Marketplace for AI skills (prompt instruction packages) targeting content creators — installs into Claude, ChatGPT, and 20+ AI agents | [🔗](https://creatorskills.co) |
 | Prefactor | AI agent runtime control plane for visibility and governance | [🔗](https://prefactor.tech/) |
+| AIGC Ultra Prompt | Write video prompts and timed shot lists from a scene description or adapt the camera direction of a gallery example. | [🔗](https://prompt.aigcultra.com/ai-video-prompt-generator) |
 | TubePrompter | Convert any video into AI-ready prompts for Sora, Midjourney, Runway, and more | [🔗](https://tubeprompter.com/) |
 | Blipix PRO | Generate Viral faceless videos on Auto-Pilot. | [🔗](https://blipix.pro/)
 | Woopicx | AI-powered image search engine with 100,000+ free icons, illustrations, and 3D assets | [🔗](https://woopicx.com/) |
@@ -143,6 +144,7 @@ Curated list of top AI Tools.
 | Marly Studio | Free browser VOD clipper: paste Twitch, Kick or TikTok VOD links or upload MP4/MKV/MOV, get captioned 9:16 vertical Shorts at up to 60fps (4h/week free, no signup, small watermark on free exports, paid removes it) | [🔗](https://marly.studio/?utm_source=github&utm_medium=referral) |
 | LynxFlow | Curated bilingual directory of 410 AI tools across 20 categories with daily link checks and open JSON API | [🔗](https://www.lynxflow.co/) |
 | Sekans | AI video editor for Windows 10/11 for streams, gameplay and podcasts: cuts silences and lists every cut with its reason so it can be restored, suggests highlights and chapters, writes subtitles (free version without watermark + paid Premium) | [🔗](https://sekansmedia.com/?lang=en) |
+| ModelVid | Generate video clips from text and extract prompts from reference videos | [🔗](https://modelvid.com) |
 
 ## Conversational AI
 
@@ -430,6 +432,7 @@ Curated list of top AI Tools.
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
 | InstantSite | AI-assisted website builder for US small businesses; free preview, publishing costs $19 a month or $97 a year | [🔗](https://tryinstantsite.com/) |
+| SuZhe AI Pricing MCP | Free, zero-auth, read-only open-source MCP server (MIT / CC BY 4.0) comparing live LLM API token rates (>272K context-cliff multipliers, Anthropic prompt-cache breakevens), subscription plans, 15-min uptime, and 28 error diagnostics via Streamable HTTP (`https://suzhe.ai/mcp`) or `uvx suzhe-ai-pricing` | [🔗](https://github.com/suzhe-ai/ai-pricing-mcp) |
 | Apidly Cloud | Managed GPU servers for AI work, billed by the second from prepaid credit, with a REST API, CLI and MCP server. | [🔗](https://apidly.com/) |
 
 
@@ -717,6 +720,7 @@ Curated list of top AI Tools.
 | Compass | AI-driven answers to SaaS research questions | [🔗](https://www.getwhys.io/compass) |
 | MuckBrass | Find & Validate Startup Ideas | [🔗](https://www.muckbrass.com) |
 | IdeaHunter | AI research for demand-backed app and micro-SaaS ideas | [🔗](https://ideahunter.today) |
+| ProfitSearcher | Check dated pricing and revenue snapshots for AI tools against linked sources and export a Markdown brief. | [🔗](https://www.profitsearcher.com/en/reports) |
 | Phind | An AI search engine, using multi-step reasoning to find the answer & generative UI to present it in a beautiful and interactive way.| [🔗](https://www.phind.com/)|
 | DeepResearch-Agent | An OpenAI-like DeepResearch agent that plans and thinks, equipped with a beautiful frontend (UI). | [🔗](https://github.com/Parveshiiii/Deepresearch-Agent) |
 |AI Conference Deadline | AI/ML conference deadline tracker| [🔗](https://www.aiconferenceddl.com/)|
