@@ -562,6 +562,7 @@ Curated list of top AI Tools.
 
 | traxy | AI GTM engine for B2B teams to find ICP leads and run LinkedIn and email outbound via web or MCP (https://api.traxy.ai/api/v1/mcp), with user approval on every message. | [🔗](https://traxy.ai) |
 | Seonix | Runs a site audit, researches keywords, writes SEO articles in 50+ languages and publishes them on schedule to WordPress, Shopify, Webflow, Ghost or Wix; checks weekly whether ChatGPT and Gemini name the brand | [🔗](https://seonix.ai) |
+| Top10Gap | AI-assisted YouTube buyer-keyword SERP intelligence & zero-auth MCP server (320 keywords, 3,200 Top-10 videos audited daily) | [🔗](https://top10gap.com) |
 
 ## Productivity
 
