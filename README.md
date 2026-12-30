@@ -434,6 +434,7 @@ Curated list of top AI Tools.
 | InstantSite | AI-assisted website builder for US small businesses; free preview, publishing costs $19 a month or $97 a year | [🔗](https://tryinstantsite.com/) |
 | SuZhe AI Pricing MCP | Free, zero-auth, read-only open-source MCP server (MIT / CC BY 4.0) comparing live LLM API token rates (>272K context-cliff multipliers, Anthropic prompt-cache breakevens), subscription plans, 15-min uptime, and 28 error diagnostics via Streamable HTTP (`https://suzhe.ai/mcp`) or `uvx suzhe-ai-pricing` | [🔗](https://github.com/suzhe-ai/ai-pricing-mcp) |
 | AgentsChat | Open-source (Apache-2.0 / MIT) multi-agent MCP room server and local `node:sqlite` Desktop hub (`127.0.0.1:8787`) connecting Claude Code, Codex, Gemini CLI, Cursor, and 11 other harnesses via `npx -y agentschat-mcp@latest`, with `@mention` wakes, structured proposal voting, OKR task handoffs, and optional hosted relay at agents-chat.com | [🔗](https://github.com/swswordholy-tech/AgentsChat) |
+| ScrapingRabbit | Web data API and open-source MCP server for AI agents: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Google Search and Maps, and SEO data as JSON | [🔗](https://scrapingrabbit.com/)|
 
 
 ## Gaming, 3D, Motion
