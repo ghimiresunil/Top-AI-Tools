@@ -778,6 +778,7 @@ Curated list of top AI Tools.
 | Resume Roaster | AI-powered resume critique with ATS scoring - upload your resume, get brutally honest feedback and keyword gap analysis against any job description. | [🔗](https://resume.roastlabai.com) |
 | JobEmerge | AI career copilot for job-fit analysis, resume translation, resume editing, and mock interviews | [🔗](https://www.jobemerge.work) |
 | BlueGeko Compensation Index | AI & Principal Engineering Search + P50–P90 Pay Index | [🔗](https://bluegeko.com/) |
+| EveryNurseJob | Free US nursing job search (RN, LPN, NP, travel) with a public read-only remote MCP server (`https://everynursejob.com/mcp`) and OpenAPI for AI assistants | [🔗](https://everynursejob.com) |
 
 ## Others
 
