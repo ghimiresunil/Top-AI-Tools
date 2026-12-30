@@ -689,6 +689,7 @@ Curated list of top AI Tools.
 
 | Tools | Used for | Link |
 |------ | ------------ | :----------: |
+| Altworthy MCP | Ask an AI assistant to compare alternatives to Big Tech apps and cite dated sources for ownership and price. | [🔗](https://altworthy.com/agents) |
 | GoodListen | Find your next Podcast with the help of AI. AI-driven audio comprehension app | [🔗](https://goodlisten.co/)|
 | Ask Anything (by Perplexity)| combines large language models with search engines for question answering | [🔗](https://www.perplexity.ai/)|
 | Bird SQL (by Perplexity)| AI-powered search for the Twitter's social graph | [🔗](https://www.perplexity.ai/sql)|
