@@ -56,6 +56,7 @@ Curated list of top AI Tools.
 | Phraser | the collaborative creative AI tool | [🔗](https://phraser.tech)|
 | Playground | search prompts for art generation | [🔗](https://playgroundai.com/)|
 | Synthesia | AI video creation platform | [🔗](https://www.synthesia.io/)|
+| FariVideo | Cross-platform AI video studio combining 160+ photo-to-video effects with 24-shot multi-model storyboarding and node-canvas character locking across Seedance, Kling, and Veo | [🔗](https://farivideo.com) |
 | Craiyon (Formerly DALL-E Mini) | Free online AI image generator from text| [🔗](https://www.craiyon.com/)|
 | IRIS Clarity Studio | AI powered online tool for voice isolation/noise cancellation | [🔗](https://studio.iris.audio/)
 | Human Generator | AI powered generator of people | [🔗](https://generated.photos/human-generator)
