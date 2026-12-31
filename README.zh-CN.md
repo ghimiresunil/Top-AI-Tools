@@ -42,6 +42,7 @@ Curated list of top AI Tools.
 | Phraser | 协作型创意 AI 工具 | [🔗](https://phraser.tech) |
 | Playground | 艺术生成提示（prompts）搜索 | [🔗](https://playgroundai.com/) |
 | Synthesia | AI 视频创建平台 | [🔗](https://www.synthesia.io/) |
+| FariVideo | 跨平台 AI 视频创作工作台，结合 160+ 一键照片转视频模板与多模型 24 镜分镜画布（支持 Seedance、Kling、Veo） | [🔗](https://farivideo.com) |
 | Craiyon (Formerly DALL-E Mini) | 基于文本的在线免费图片生成器 | [🔗](https://www.craiyon.com/) |
 | IRIS Clarity Studio | AI 驱动的在线语音隔离 / 降噪工具 | [🔗](https://studio.iris.audio/) |
 | Human Generator | AI 生成人物照片 | [🔗](https://generated.photos/human-generator) |
