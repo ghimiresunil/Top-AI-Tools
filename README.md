@@ -433,6 +433,7 @@ Curated list of top AI Tools.
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
 | Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
 | InstantSite | AI-assisted website builder for US small businesses; free preview, publishing costs $19 a month or $97 a year | [🔗](https://tryinstantsite.com/) |
+| Kunavo | Paid, prepaid AI model API gateway with per-key usage costs and CSV exports. | [🔗](https://kunavo.com) |
 | SuZhe AI Pricing MCP | Free, zero-auth, read-only open-source MCP server (MIT / CC BY 4.0) comparing live LLM API token rates (>272K context-cliff multipliers, Anthropic prompt-cache breakevens), subscription plans, 15-min uptime, and 28 error diagnostics via Streamable HTTP (`https://suzhe.ai/mcp`) or `uvx suzhe-ai-pricing` | [🔗](https://github.com/suzhe-ai/ai-pricing-mcp) |
 | AgentsChat | Open-source (Apache-2.0 / MIT) multi-agent MCP room server and local `node:sqlite` Desktop hub (`127.0.0.1:8787`) connecting Claude Code, Codex, Gemini CLI, Cursor, and 11 other harnesses via `npx -y agentschat-mcp@latest`, with `@mention` wakes, structured proposal voting, OKR task handoffs, and optional hosted relay at agents-chat.com | [🔗](https://github.com/swswordholy-tech/AgentsChat) |
 
