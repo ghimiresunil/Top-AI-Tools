@@ -342,6 +342,7 @@ Curated list of top AI Tools.
 | Codeium | free AI powered code completion | [🔗](https://www.codeium.com/)|
 | Capacity | Create fullstack web applications using AI | [🔗](https://capacity.so/)|
 | Codeflash | Ship Blazing-Fast Python Code — Every Time. | [🔗](https://www.codeflash.ai/) 
+| DinGo for Codex | Review, edit or undo model-suggested follow-up prompts in Codex for Windows. Chinese desktop UI. | [🔗](https://cedar15243.github.io/dingo-for-codex/en/) |
 | Ghostwriter (by Replit) | AI pair programmer | [🔗](https://replit.com/site/ghostwriter)|
 | GitHub Copilot | an AI pair programmer | [🔗](https://github.com/features/copilot)|
 | GoCodeo | GoCodeo is an AI agent for building full-stack apps in minutes | [🔗](https://www.gocodeo.com/)|
