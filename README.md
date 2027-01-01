@@ -686,6 +686,7 @@ Curated list of top AI Tools.
 | SubtitleGenerator | Browser AI subtitle generator: generate, fix, style and export video subtitles. First video up to 10 minutes free, no signup. | [🔗](https://subtitlegenerator.app/) |
 | Voiceshard | Free AI text to speech with realistic and character voices: create and listen with no signup, sign in free to download. | [🔗](https://voiceshard.com/) |
 | Plainsay | MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit & NVIDIA Parakeet TDT v3 speech-to-text and optional BYOK or Cloud LLM polishing | [🔗](https://plainsay.app) |
+| FormPine | Draft editable forms from a prompt and collect responses and file uploads by link. | [🔗](https://formpine.com/) |
 
 ## Search Engines & Tools
 
@@ -760,6 +761,7 @@ Curated list of top AI Tools.
 | Vidocu | Turn screen recordings into professional videos and documentation | [🔗](https://vidocu.ai/) |
 | AnveVoice | AI voice agent for websites — trains on your content, navigates pages, fills forms, books appointments in 50+ languages with <700ms latency | [🔗](https://anvevoice.app) |
 | Hellomatik | AI agent platform that turns company knowledge into agents that answer, sell and book across WhatsApp, email and web. | [🔗](https://hellomatik.com) |
+| ChatPine | Answer questions using help pages and hand chats to a support agent with the conversation history. | [🔗](https://chatpine.com/) |
 
 ## Phone Calls
 
