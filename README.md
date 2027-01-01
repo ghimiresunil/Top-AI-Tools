@@ -21,6 +21,7 @@ Curated list of top AI Tools.
 
 | Tools | Used for | Link |
 |------ | ------------ | :----------: |
+| VidTidy | Clean up your own/authorized videos: remove burned-in subtitles/watermarks, HD enhancement, AI subtitle replacement and 11 more tools (14 total); 50 free credits on signup, subtitle removal 60 credits/min | [🔗](https://vidtidy.cn/tools/subtitle-remover) |
 | Wan3Video | Independent browser-based Wan 3.0 text-to-video and image-to-video generator with prompt guides and model comparisons | Free + Premium |
 | DoreArt AI | AI music generator for creating original songs, vocals, lyrics, and instrumental tracks from text prompts | [🔗](https://doreartai.com) |
 | AI Dog Generator | Create AI-generated dog photos or transform your own dog into a variety of artistic styles | [🔗](https://aidoggenerator.com) |
