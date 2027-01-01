@@ -705,6 +705,7 @@ Curated list of top AI Tools.
 | AI Hotlist | Chinese AI tools, models, agents, and AI news hotlist updated every 6 hours | [🔗](https://aihot.bt199.com/)|
 | Not Human Search | Search engine for AI agents, indexing 1,100+ tools by agentic readiness | [🔗](https://nothumansearch.ai)|
 | MeetNewAI | Find AI tools by task and compare recurring free API quotas with one-time signup credits | [🔗](https://meetnewai.com/) |
+| GoatHub 58q8 | AI tool selection for Chinese creators and small teams: pick tools by 24 workflow scenes and check verified free quota, watermark, commercial use and China access (30 deep-verified tools, 10 direct) before paying; 16-dimension comparison without scores | [🔗](https://www.58q8.com/scenes?utm_source=top-ai-tools&utm_medium=referral&utm_campaign=batch1) |
 | [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) | Unofficial API and MCP server for AI agents that returns the AI Overview Google shows for a query, with its cited sources, as JSON | [🔗](https://apify.com/johnvc/Google-AI-Overview-API) |
 | [SearchApi](https://www.searchapi.io) | Real-time search results API for Google, Bing, YouTube, Amazon and other engines, with a hosted MCP server for AI agents | [🔗](https://www.searchapi.io) |
 
