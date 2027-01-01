@@ -457,6 +457,7 @@ Curated list of top AI Tools.
 | Summoned Games | Build browser games by describing them to an MCP coding agent; hosting, leaderboards, saves and multiplayer are included | [🔗](https://summoned.games)|
 | 3D-Agent | Paid Blender AI agent and AI 3D model generator: text-to-3D modeling with clean quad topology, AI retopology, UVs, rigging, animation and rendering in your open Blender scene; exports OBJ/FBX/GLB/USDZ/STL | [🔗](https://3d-agent.com/blender-ai)|
 | Forma3D | Turn one or multiple photos of an object into a 3D model and export GLB for Blender or STL for printing. | [🔗](https://phototo3dmodels.com/) |
+| DSH Explore | Play AI-built browser games and turn a mechanic into a testable prompt for a new prototype | [🔗](https://dshapp.ai/gallery?channel=games&lang=en) |
 
 ## Sales/Marketing
 
