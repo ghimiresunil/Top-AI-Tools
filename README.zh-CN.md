@@ -33,6 +33,7 @@ Curated list of top AI Tools.
 | AIvector | 不仅仅是转换器：用于生成完美 SVG 的 AI 向量引擎 | [🔗](https://aivector.ai/) |
 | FigPad | 从提示词、草图和参考图创建科研插图，并支持可编辑 SVG/PPTX 导出 | [🔗](https://figpad.ai/) |
 | AI Magic Tools (by runway) | 用于编辑与生成内容的创意工具 | [🔗](https://runwayml.com/ai-magic-tools/) |
+| GenPlenty | 上传图片或生成首帧，用提示词描述主体动作和镜头运动，生成视频前可查看预计消耗的积分。 | [🔗](https://genplenty.com/) |
 | AvatarAI | 创建照片级真实感的 AI 头像 | [🔗](https://avatarai.me/) |
 | ClipDrop | 为创作者提供的应用、插件与资源（由 AI 驱动） | [🔗](https://clipdrop.co/) |
 | DreamStudio | 开源的图像生成模型，用于生成真实感图像 | [🔗](https://stability.ai/) |

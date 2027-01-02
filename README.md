@@ -97,6 +97,7 @@ Curated list of top AI Tools.
 | Somny | AI character generator for creating personalized images and videos from your own likeness. | [🔗](https://www.somny.com/)
 | SEELE TV | Cinematic AI video studio with scene consistency and shot-level camera control. | [🔗](https://seele.tv/) |
 | MaxVideoAI | Multi-engine AI video generation hub (Sora, Veo, Pika, Kling, LTX & more) with pay-as-you-go credits. | [🔗](https://maxvideoai.com) |
+| GenPlenty | Animate an uploaded or generated image with a motion prompt and check the estimated credit cost before rendering. | [🔗](https://genplenty.com/) |
 | PVID | Free AI video generator aggregating Kling 3.0, Sora 2, Veo 3.1 with 100 free credits | [🔗](http://pvid.app/) |
 | nearerai | AI Photo Restoration: Revive Your Cherished Memories. | [🔗](https://nearerai.com/) |
 | ArtImageHub | AI-powered old photo restoration using CodeFormer + GFPGAN + Real-ESRGAN; repairs scratches, fading, and blurry faces on old family photos. | [🔗](https://artimagehub.com/old-photo-restoration) |
